@@ -1,0 +1,65 @@
+[
+  {
+    "source_id": "P03_C01",
+    "summary_id": "P03_S01",
+    "score": 0.5,
+    "source_evidence": "320 participants",
+    "summary_evidence": "A randomized trial compared 12 weeks of tai chi, conventional exercise, and no intervention in 320 adults aged 60 or older with chronic insomnia."
+  },
+  {
+    "source_id": "P03_C02",
+    "summary_id": "P03_S01",
+    "score": 0.5714,
+    "source_evidence": "aged 60 years or older and with chronic insomnia",
+    "summary_evidence": "A randomized trial compared 12 weeks of tai chi, conventional exercise, and no intervention in 320 adults aged 60 or older with chronic insomnia."
+  },
+  {
+    "source_id": "P03_C04",
+    "summary_id": "P03_S01",
+    "score": 1.0,
+    "source_evidence": "12-week tai chi training",
+    "summary_evidence": "A randomized trial compared 12 weeks of tai chi, conventional exercise, and no intervention in 320 adults aged 60 or older with chronic insomnia."
+  },
+  {
+    "source_id": "P03_C05",
+    "summary_id": "P03_S01",
+    "score": 0.8571,
+    "source_evidence": "12-week tai chi training, 12-week conventional exercise, and no intervention control",
+    "summary_evidence": "A randomized trial compared 12 weeks of tai chi, conventional exercise, and no intervention in 320 adults aged 60 or older with chronic insomnia."
+  },
+  {
+    "source_id": "P03_C06",
+    "summary_id": "P03_S02",
+    "score": 0.6667,
+    "source_evidence": "actigraphy sleep assessment",
+    "summary_evidence": "Actigraphy showed better sleep efficiency and less wakefulness after sleep onset in both active groups compared with controls."
+  },
+  {
+    "source_id": "P03_C07",
+    "summary_id": "P03_S03",
+    "score": 0.25,
+    "source_evidence": "24 months after the intervention",
+    "summary_evidence": "Benefits remained at 24 months, and objective sleep outcomes did not differ significantly between the exercise groups."
+  },
+  {
+    "source_id": "P03_C08",
+    "summary_id": "P03_S01",
+    "score": 0.1667,
+    "source_evidence": "+3.5%; 95% CI, 1.8-5.2",
+    "summary_evidence": "A randomized trial compared 12 weeks of tai chi, conventional exercise, and no intervention in 320 adults aged 60 or older with chronic insomnia."
+  },
+  {
+    "source_id": "P03_C09",
+    "summary_id": "P03_S03",
+    "score": 0.4286,
+    "source_evidence": "no significant differences between the exercise and tai chi groups",
+    "summary_evidence": "Benefits remained at 24 months, and objective sleep outcomes did not differ significantly between the exercise groups."
+  },
+  {
+    "source_id": "P03_C10",
+    "summary_id": "P03_S02",
+    "score": 0.25,
+    "source_evidence": "absolute improvements in sleep parameters were modest",
+    "summary_evidence": "Actigraphy showed better sleep efficiency and less wakefulness after sleep onset in both active groups compared with controls."
+  }
+]

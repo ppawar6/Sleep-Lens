@@ -1,0 +1,58 @@
+[
+  {
+    "source_id": "P01_C02",
+    "summary_id": "P01_S01",
+    "score": 1.0,
+    "source_evidence": "adult women suffering from insomnia",
+    "summary_evidence": "Twenty-four women with insomnia were randomly assigned to 12 weeks of moderate-to-vigorous aerobic exercise or a control group."
+  },
+  {
+    "source_id": "P01_C04",
+    "summary_id": "P01_S01",
+    "score": 1.0,
+    "source_evidence": "moderate to vigorous aerobic exercise training",
+    "summary_evidence": "Twenty-four women with insomnia were randomly assigned to 12 weeks of moderate-to-vigorous aerobic exercise or a control group."
+  },
+  {
+    "source_id": "P01_C05",
+    "summary_id": "P01_S01",
+    "score": 1.0,
+    "source_evidence": "for 12 weeks",
+    "summary_evidence": "Twenty-four women with insomnia were randomly assigned to 12 weeks of moderate-to-vigorous aerobic exercise or a control group."
+  },
+  {
+    "source_id": "P01_C06",
+    "summary_id": "P01_S02",
+    "score": 0.6667,
+    "source_evidence": "Insomnia Severity Index, ISI) and objective (actigraphy recordings)",
+    "summary_evidence": "Researchers assessed sleep with the Insomnia Severity Index and actigraphy and monitored core temperature."
+  },
+  {
+    "source_id": "P01_C07",
+    "summary_id": "P01_S02",
+    "score": 0.2857,
+    "source_evidence": "minimum 24 h",
+    "summary_evidence": "Researchers assessed sleep with the Insomnia Severity Index and actigraphy and monitored core temperature."
+  },
+  {
+    "source_id": "P01_C08",
+    "summary_id": "P01_S02",
+    "score": 0.6667,
+    "source_evidence": "showed a decrease in ISI",
+    "summary_evidence": "Researchers assessed sleep with the Insomnia Severity Index and actigraphy and monitored core temperature."
+  },
+  {
+    "source_id": "P01_C09",
+    "summary_id": "P01_S03",
+    "score": 0.3333,
+    "source_evidence": "batyphase value was lowered (p = 0.037) whereas its amplitude was larger",
+    "summary_evidence": "Exercise was associated with improved insomnia symptoms and changes in objective sleep measures and temperature rhythms."
+  },
+  {
+    "source_id": "P01_C10",
+    "summary_id": "P01_S03",
+    "score": 0.6667,
+    "source_evidence": "tight correlation between the evolution of insomnia",
+    "summary_evidence": "Exercise was associated with improved insomnia symptoms and changes in objective sleep measures and temperature rhythms."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "source_id": "P02_C01",
+    "summary_id": "P02_S01",
+    "score": 0.5,
+    "source_evidence": "28 participants",
+    "summary_evidence": "In a randomized crossover trial, 28 adults completed an evening sitting condition and a condition with three-minute bodyweight resistance breaks every 30 minutes over four hours."
+  },
+  {
+    "source_id": "P02_C04",
+    "summary_id": "P02_S01",
+    "score": 0.6667,
+    "source_evidence": "randomised crossover trial",
+    "summary_evidence": "In a randomized crossover trial, 28 adults completed an evening sitting condition and a condition with three-minute bodyweight resistance breaks every 30 minutes over four hours."
+  },
+  {
+    "source_id": "P02_C05",
+    "summary_id": "P02_S01",
+    "score": 0.5,
+    "source_evidence": "3 min of bodyweight resistance exercise activity breaks every 30 min",
+    "summary_evidence": "In a randomized crossover trial, 28 adults completed an evening sitting condition and a condition with three-minute bodyweight resistance breaks every 30 minutes over four hours."
+  },
+  {
+    "source_id": "P02_C06",
+    "summary_id": "P02_S02",
+    "score": 0.75,
+    "source_evidence": "wrist-worn ActiGraph GT3+ accelerometers paired with a sleep and wear time diary",
+    "summary_evidence": "Wrist accelerometers and diaries assessed subsequent sleep."
+  },
+  {
+    "source_id": "P02_C07",
+    "summary_id": "P02_S03",
+    "score": 0.1538,
+    "source_evidence": "27.7 min (95% CI: 2.3 to 52.4",
+    "summary_evidence": "Activity breaks increased sleep duration on the intervention night compared with prolonged sitting, but did not significantly change sleep efficiency or awakenings."
+  },
+  {
+    "source_id": "P02_C08",
+    "summary_id": "P02_S03",
+    "score": 0.4,
+    "source_evidence": "no significant effect on mean sleep efficiency",
+    "summary_evidence": "Activity breaks increased sleep duration on the intervention night compared with prolonged sitting, but did not significantly change sleep efficiency or awakenings."
+  },
+  {
+    "source_id": "P02_C09",
+    "summary_id": "P02_S02",
+    "score": 0.1429,
+    "source_evidence": "wake after sleep onset (1.0 min, 95% CI: -9.6 to 11.7, p=0.849)",
+    "summary_evidence": "Wrist accelerometers and diaries assessed subsequent sleep."
+  },
+  {
+    "source_id": "P02_C10",
+    "summary_id": "P02_S04",
+    "score": 0.75,
+    "source_evidence": "Future research should explore the longer-term impact",
+    "summary_evidence": "The findings concern a short intervention; the authors call for longer-term research."
+  }
+]

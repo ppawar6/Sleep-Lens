@@ -1,0 +1,148 @@
+[
+  {
+    "paper_id": "P01",
+    "version": "source",
+    "nodes": 11,
+    "edges": 13,
+    "density": 0.118182,
+    "semantic_types": {
+      "study": 1,
+      "population": 2,
+      "design": 1,
+      "intervention": 1,
+      "duration": 1,
+      "measurement": 2,
+      "outcome": 3
+    },
+    "degree": {
+      "P01": 11,
+      "P01_C01": 2,
+      "P01_C02": 2,
+      "P01_C03": 2,
+      "P01_C04": 5,
+      "P01_C05": 2,
+      "P01_C06": 2,
+      "P01_C07": 2,
+      "P01_C08": 3,
+      "P01_C09": 3,
+      "P01_C10": 3
+    }
+  },
+  {
+    "paper_id": "P01",
+    "version": "summary",
+    "nodes": 5,
+    "edges": 4,
+    "density": 0.2,
+    "semantic_types": {
+      "study": 1,
+      "population": 4
+    },
+    "degree": {
+      "P01": 5,
+      "P01_S01": 2,
+      "P01_S02": 2,
+      "P01_S03": 2,
+      "P01_S04": 2
+    }
+  },
+  {
+    "paper_id": "P02",
+    "version": "source",
+    "nodes": 11,
+    "edges": 13,
+    "density": 0.118182,
+    "semantic_types": {
+      "study": 1,
+      "population": 3,
+      "design": 1,
+      "intervention": 1,
+      "measurement": 1,
+      "outcome": 3,
+      "qualifier": 1
+    },
+    "degree": {
+      "P02": 11,
+      "P02_C01": 2,
+      "P02_C02": 2,
+      "P02_C03": 2,
+      "P02_C04": 2,
+      "P02_C05": 5,
+      "P02_C06": 2,
+      "P02_C07": 3,
+      "P02_C08": 3,
+      "P02_C09": 3,
+      "P02_C10": 2
+    }
+  },
+  {
+    "paper_id": "P02",
+    "version": "summary",
+    "nodes": 5,
+    "edges": 5,
+    "density": 0.25,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "outcome": 1,
+      "intervention": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P02": 5,
+      "P02_S01": 2,
+      "P02_S02": 3,
+      "P02_S03": 3,
+      "P02_S04": 2
+    }
+  },
+  {
+    "paper_id": "P03",
+    "version": "source",
+    "nodes": 11,
+    "edges": 12,
+    "density": 0.109091,
+    "semantic_types": {
+      "study": 1,
+      "population": 3,
+      "duration": 2,
+      "intervention": 1,
+      "measurement": 1,
+      "outcome": 2,
+      "qualifier": 1
+    },
+    "degree": {
+      "P03": 11,
+      "P03_C01": 2,
+      "P03_C02": 2,
+      "P03_C03": 2,
+      "P03_C04": 2,
+      "P03_C05": 4,
+      "P03_C06": 2,
+      "P03_C07": 2,
+      "P03_C08": 3,
+      "P03_C09": 3,
+      "P03_C10": 2
+    }
+  },
+  {
+    "paper_id": "P03",
+    "version": "summary",
+    "nodes": 5,
+    "edges": 4,
+    "density": 0.2,
+    "semantic_types": {
+      "study": 1,
+      "population": 2,
+      "comparator": 1,
+      "intervention": 1
+    },
+    "degree": {
+      "P03": 5,
+      "P03_S01": 2,
+      "P03_S02": 2,
+      "P03_S03": 2,
+      "P03_S04": 2
+    }
+  }
+]

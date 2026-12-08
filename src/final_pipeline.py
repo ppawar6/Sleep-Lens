@@ -1,0 +1,203 @@
+"""Reproducible final-mode pipeline for Sleep-Lens.
+
+The pilot remains in :mod:`run_pilot`.  This module adds the final workflow:
+source-first unit sheets, independent annotation agreement, text-derived
+source/summary graphs, and an annotation-gated evaluation path.  It uses only
+the Python standard library so the preparation and agreement steps run offline.
+"""
+from __future__ import annotations
+
+import argparse, csv, hashlib, json, math, pathlib, re, statistics, xml.etree.ElementTree as ET
+from collections import Counter, defaultdict
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+LABELS = ("Preserved", "Consequential omission", "Reasonable compression")
+ISSUES = ("", "Partial coverage", "Contradictory coverage", "Unsupported summary claim", "Overweighted claim")
+TYPES = ("population", "design", "intervention", "comparator", "outcome", "time_point", "effect_uncertainty", "qualification")
+WORD_RE = re.compile(r"[A-Za-z0-9%]+")
+
+
+def read_json(path):
+    return json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+
+
+def source_units(paper):
+    """Return source-first units; status/reviewer fields are deliberately ignored."""
+    return [{"unit_id": c["id"], "type": c["type"], "text": c["text"],
+             "source_passage": c["source_anchor"]} for c in paper["claims"]]
+
+
+def sentences(text):
+    return [s.strip() for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()]
+
+
+def semantic_type(text):
+    t = text.lower()
+    if any(x in t for x in ("exercise", "tai chi", "activity break", "sitting")): return "intervention"
+    if any(x in t for x in ("control", "comparator", "versus", "compared")): return "comparator"
+    if any(x in t for x in ("ci", "p =", "p<", "significant", "mean", "%")): return "effect_uncertainty"
+    if any(x in t for x in ("week", "month", "night", "24-hour", "follow-up")): return "time_point"
+    if any(x in t for x in ("random", "trial", "crossover", "parallel")): return "design"
+    if any(x in t for x in ("participant", "women", "adults", "aged")): return "population"
+    if any(x in t for x in ("sleep", "insomnia", "wake", "awakening", "efficiency")): return "outcome"
+    return "qualification"
+
+
+def tokens(text):
+    return set(x.lower() for x in WORD_RE.findall(text))
+
+
+def text_graph(paper, version):
+    """Build each graph from its own text.  No saved status or model output is read."""
+    if version == "source":
+        units = source_units(paper)
+        nodes = [{"id": paper["id"], "text": paper["short"], "type": "study", "evidence": ""}]
+        nodes += [{"id": u["unit_id"], "text": u["text"], "type": u["type"], "evidence": u["source_passage"]} for u in units]
+        edges = [(paper["id"], u["unit_id"], "has_" + u["type"]) for u in units]
+    elif version == "summary":
+        nodes = [{"id": paper["id"], "text": paper["short"], "type": "study", "evidence": ""}]
+        units = []
+        for i, sentence in enumerate(sentences(paper["summary"]), 1):
+            u = {"unit_id": f"{paper['id']}_S{i:02d}", "text": sentence, "type": semantic_type(sentence), "source_passage": sentence}
+            units.append(u)
+            nodes.append({"id": u["unit_id"], "text": sentence, "type": u["type"], "evidence": sentence})
+        edges = [(paper["id"], u["unit_id"], "states_" + u["type"]) for u in units]
+    else:
+        raise ValueError("version must be source or summary")
+    # Structural relations are text-derived and intentionally conservative.
+    interventions = [n for n in nodes if n["type"] == "intervention"]
+    outcomes = [n for n in nodes if n["type"] in ("outcome", "effect_uncertainty")]
+    if interventions:
+        edges += [(interventions[0]["id"], n["id"], "relates_to") for n in outcomes]
+    return nodes, edges
+
+
+def align_graphs(paper):
+    source, _ = text_graph(paper, "source")
+    summary, _ = text_graph(paper, "summary")
+    aligned = []
+    for s in source:
+        if s["type"] == "study": continue
+        best = None
+        for t in summary:
+            if t["type"] == "study": continue
+            overlap = len(tokens(s["text"]) & tokens(t["text"]))
+            score = overlap / max(1, len(tokens(s["text"])))
+            if best is None or score > best["score"]: best = {"source_id": s["id"], "summary_id": t["id"], "score": round(score, 4), "source_evidence": s["evidence"], "summary_evidence": t["evidence"]}
+        if best and best["score"] > 0: aligned.append(best)
+    return aligned
+
+
+def graph_stats(nodes, edges):
+    degree = Counter(n["id"] for n in nodes)
+    for a, b, _ in edges: degree[a] += 1; degree[b] += 1
+    n = len(nodes)
+    return {"nodes": n, "edges": len(edges), "density": round(len(edges) / max(1, n * (n - 1)), 6),
+            "semantic_types": dict(Counter(n["type"] for n in nodes)),
+            "degree": dict(sorted(degree.items()))}
+
+
+def write_graphml(nodes, edges, path):
+    ns = "http://graphml.graphdrawing.org/xmlns"; ET.register_namespace("", ns)
+    root = ET.Element("{" + ns + "}graphml")
+    for key, attr in (("text", "text"), ("type", "type"), ("evidence", "evidence"), ("relation", "relation")):
+        ET.SubElement(root, "{" + ns + "}key", id=key, **{"for": "edge" if key == "relation" else "node", "attr.name": attr, "attr.type": "string"})
+    g = ET.SubElement(root, "{" + ns + "}graph", edgedefault="directed")
+    for n in nodes:
+        e = ET.SubElement(g, "{" + ns + "}node", id=n["id"])
+        for k in ("text", "type", "evidence"): ET.SubElement(e, "{" + ns + "}data", key=k).text = n.get(k, "")
+    for i, (a, b, r) in enumerate(edges):
+        e = ET.SubElement(g, "{" + ns + "}edge", id=f"e{i}", source=a, target=b)
+        ET.SubElement(e, "{" + ns + "}data", key="relation").text = r
+    ET.ElementTree(root).write(path, encoding="utf-8", xml_declaration=True)
+
+
+def prepare_annotations(data_path, out_dir):
+    papers = read_json(data_path); out = pathlib.Path(out_dir); out.mkdir(parents=True, exist_ok=True)
+    fields = ["paper_id", "unit_id", "source_passage", "summary", "classification", "evidence", "rationale", "issue"]
+    rows = [{"paper_id": p["id"], "unit_id": u["unit_id"], "source_passage": u["source_passage"], "summary": p["summary"], "classification": "", "evidence": "", "rationale": "", "issue": ""} for p in papers for u in source_units(p)]
+    for name in ("pratiksha", "natalie"):
+        with (out / f"{name}_annotations.csv").open("w", newline="", encoding="utf-8-sig") as f:
+            w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); w.writerows(rows)
+    (out / "README.md").write_text("# Independent annotation worksheets\n\nFill only one reviewer file. Use exactly the three labels and record a passage and rationale. These files are outside `results/` so generated outputs cannot overwrite them.\n\nLabels: **Preserved** = the summary conveys the unit accurately; **Consequential omission** = the summary omits or materially loses a detail needed to interpret the finding; **Reasonable compression** = shorter wording preserves the unit's meaning and decision-relevant qualification. Use `issue` for partial, contradictory, unsupported, or overweighted coverage.\n", encoding="utf-8")
+
+
+def read_annotations(path, expected):
+    with pathlib.Path(path).open(newline="", encoding="utf-8-sig") as f: rows = list(csv.DictReader(f))
+    required = {"paper_id", "unit_id", "source_passage", "summary", "classification", "evidence", "rationale", "issue"}
+    if not rows or not required.issubset(rows[0]): raise ValueError(f"Invalid worksheet columns: {path}")
+    got = {(r["paper_id"], r["unit_id"]) for r in rows}
+    if got != expected: raise ValueError(f"Worksheet IDs/coverage do not match corpus: {path}")
+    for r in rows:
+        if r["classification"] not in LABELS: raise ValueError(f"Unlabeled or invalid classification: {r['unit_id']}")
+        if r["issue"] not in ISSUES: raise ValueError(f"Invalid issue: {r['unit_id']}")
+        if not r["evidence"].strip() or not r["rationale"].strip(): raise ValueError(f"Evidence and rationale required: {r['unit_id']}")
+    return {r["unit_id"]: r for r in rows}
+
+
+def kappa(a, b):
+    n = len(a); agree = sum(x == y for x, y in zip(a, b)); po = agree / n
+    ca, cb = Counter(a), Counter(b); pe = sum(ca[k] * cb[k] for k in LABELS) / (n * n)
+    return 0.0 if pe == 1 else (po - pe) / (1 - pe)
+
+
+def agreement(data_path, first, second, out_dir):
+    papers = read_json(data_path); expected = {(p["id"], u["unit_id"]) for p in papers for u in source_units(p)}
+    a = read_annotations(first, expected); b = read_annotations(second, expected); ids = sorted(a)
+    av, bv = [a[i]["classification"] for i in ids], [b[i]["classification"] for i in ids]
+    table = {x: {y: 0 for y in LABELS} for x in LABELS}
+    for x, y in zip(av, bv): table[x][y] += 1
+    out = pathlib.Path(out_dir); out.mkdir(parents=True, exist_ok=True)
+    disagreements = [dict(paper_id=a[i]["paper_id"], unit_id=i, reviewer_1=a[i]["classification"], reviewer_2=b[i]["classification"]) for i in ids if a[i]["classification"] != b[i]["classification"]]
+    with (out / "disagreements.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["paper_id", "unit_id", "reviewer_1", "reviewer_2"]); w.writeheader(); w.writerows(disagreements)
+    result = {"jointly_labeled_units": len(ids), "raw_agreement": round(sum(x == y for x, y in zip(av, bv)) / len(ids), 6), "unweighted_cohen_kappa": round(kappa(av, bv), 6), "cross_tabulation": table, "disagreements": len(disagreements)}
+    (out / "agreement.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+    return result
+
+
+def import_adjudication(disagreement_path, adjudicated_path, out_path):
+    with pathlib.Path(disagreement_path).open(newline="", encoding="utf-8-sig") as f: source = list(csv.DictReader(f))
+    with pathlib.Path(adjudicated_path).open(newline="", encoding="utf-8-sig") as f: decisions = list(csv.DictReader(f))
+    d = {r["unit_id"]: r["final_label"] for r in decisions}
+    if set(d) != {r["unit_id"] for r in source} or any(v not in LABELS for v in d.values()): raise ValueError("Adjudication must contain every disagreement and valid final_label values")
+    pathlib.Path(out_path).write_text(json.dumps({"source_disagreements": source, "final_decisions": d}, indent=2), encoding="utf-8")
+
+
+def run_graphs(data_path, out_dir):
+    papers = read_json(data_path); out = pathlib.Path(out_dir); out.mkdir(parents=True, exist_ok=True); rows = []
+    for p in papers:
+        for version in ("source", "summary"):
+            nodes, edges = text_graph(p, version); write_graphml(nodes, edges, out / f"{p['id']}_{version}_final.graphml")
+            rows.append({"paper_id": p["id"], "version": version, **graph_stats(nodes, edges)})
+        (out / f"{p['id']}_alignments.json").write_text(json.dumps(align_graphs(p), indent=2), encoding="utf-8")
+    (out / "final_graph_statistics.json").write_text(json.dumps(rows, indent=2), encoding="utf-8")
+    return rows
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Sleep-Lens final pipeline; all commands are offline.")
+    sub = ap.add_subparsers(dest="command", required=True)
+    p = sub.add_parser("prepare-annotations"); p.add_argument("--data", default=ROOT / "data/pilot.json"); p.add_argument("--output", default=ROOT / "annotations")
+    p = sub.add_parser("agreement"); p.add_argument("--data", default=ROOT / "data/pilot.json"); p.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); p.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); p.add_argument("--output", default=ROOT / "results/final")
+    p = sub.add_parser("graphs"); p.add_argument("--data", default=ROOT / "data/pilot.json"); p.add_argument("--output", default=ROOT / "results/final")
+    p = sub.add_parser("import-adjudication"); p.add_argument("--disagreements", default=ROOT / "results/final/disagreements.csv"); p.add_argument("--decisions", required=True); p.add_argument("--output", default=ROOT / "annotations/adjudicated.json")
+    p = sub.add_parser("finalize"); p.add_argument("--data", default=ROOT / "data/pilot.json"); p.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); p.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); p.add_argument("--adjudicated", default=ROOT / "annotations/adjudicated.json"); p.add_argument("--output", default=ROOT / "results/final")
+    args = ap.parse_args(argv)
+    if args.command == "prepare-annotations": prepare_annotations(args.data, args.output)
+    elif args.command == "agreement": print(json.dumps(agreement(args.data, args.pratiksha, args.natalie, args.output), indent=2))
+    elif args.command == "graphs": print(json.dumps(run_graphs(args.data, args.output), indent=2))
+    elif args.command == "import-adjudication": import_adjudication(args.disagreements, args.decisions, args.output)
+    else:
+        result = agreement(args.data, args.pratiksha, args.natalie, args.output)
+        print(json.dumps(result, indent=2))
+        if pathlib.Path(args.adjudicated).exists():
+            import sys
+            sys.path.insert(0, str(ROOT / "src"))
+            from train_models import run
+            print(json.dumps(run(args.data, args.pratiksha, args.natalie, args.adjudicated, args.output), indent=2))
+        else:
+            print("Agreement saved. Final model results await annotations/adjudicated.json.")
+
+
+if __name__ == "__main__": main()

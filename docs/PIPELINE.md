@@ -15,4 +15,19 @@ flowchart TD
  J --> K[Held out evaluation and reader feedback]
 ```
 
-Current checkpoint: A-G implemented as saved assistant-generated outputs and deterministic replay. Independent review H and trained evaluation I-K remain future work. The graph model uses source graph plus text features, never label-derived aligned graph differences.
+Current checkpoint: the pilot A-G remains implemented as saved assistant-generated outputs and deterministic replay. Final mode adds source-first worksheets, independent agreement, and a text-derived graph path. Independent review and trained evaluation remain gated on two completed worksheets. The final graph model must use source graph plus text features, never label-derived aligned graph differences.
+
+```mermaid
+flowchart LR
+ M[corpus_manifest.csv] --> N[source import and eligibility check]
+ N --> O[blank independent worksheets]
+ O --> P[agreement and disagreements]
+ P --> Q[adjudicated decisions]
+ N --> R[source text graph]
+ N --> S[summary text graph]
+ R --> T[alignment with evidence spans]
+ S --> T
+ Q --> U[paper-grouped evaluation]
+ T --> V[reader feedback and figures]
+ U --> V
+```
