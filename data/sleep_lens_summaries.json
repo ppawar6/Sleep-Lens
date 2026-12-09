@@ -1,0 +1,122 @@
+{
+  "P04": {
+    "summary": "Forty-three sedentary adults aged 50 to 76 with moderate sleep complaints were randomized to 16 weeks of moderate-intensity exercise or a wait-list control. The exercise program prescribed four weekly sessions of walking or low-impact aerobics. At 16 weeks, the exercise group had a Pittsburgh Sleep Quality Index score 3.4 points lower than controls (95% CI 1.9 to 5.4 points). Participants also reported falling asleep sooner and sleeping longer.",
+    "summary_status": "available",
+    "pmid": "8980207",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/8980207/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P05": {
+    "summary": "Sixty-six underactive adults aged 55 or older with mild to moderate chronic sleep complaints were randomized to 12 months of mainly moderate-intensity endurance exercise or health education. Laboratory sleep recordings showed less stage 1 sleep (between-group difference 2.3, 95% CI 0.7 to 4.0), more stage 2 sleep, and fewer early-night awakenings in the exercise group. Participants also reported less sleep disturbance and faster sleep onset. The authors characterized the improvements as modest.",
+    "summary_status": "available",
+    "pmid": "18840807",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/18840807/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P06": {
+    "summary": "Seventeen sedentary adults aged 55 or older with chronic insomnia were randomized to 16 weeks of aerobic exercise plus sleep hygiene or to a nonexercise activity plus the same sleep hygiene education. Self-reported sleep quality improved more with exercise on the overall Pittsburgh Sleep Quality Index and several subscales. Depressive symptoms and daytime sleepiness also declined relative to baseline in the exercise group. This was a small trial using questionnaire-based sleep outcomes.",
+    "summary_status": "available",
+    "pmid": "20813580",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/20813580/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P07": {
+    "summary": "Forty-eight adults with chronic primary insomnia were randomized to a control group or one session of moderate aerobic, vigorous aerobic, or moderate resistance exercise. Sleep was assessed with laboratory recordings and diaries before and after the session. In the moderate aerobic group, laboratory recordings showed 55% shorter sleep onset, 30% less total wake time, 18% longer sleep, and 13% higher sleep efficiency. The findings describe an acute response.",
+    "summary_status": "available",
+    "pmid": "20572421",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/20572421/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P08": {
+    "summary": "Forty-one inactive adults with insomnia were enrolled in a two-arm randomized trial of a monitored program targeting at least 150 minutes of moderate-to-vigorous activity per week for six months. At six months, the activity group’s Insomnia Severity Index score fell by an average of four points (p = 0.03). Depression and anxiety scores also declined, while daytime fatigue showed no significant effect. The reported changes were independent of measured light exposure.",
+    "summary_status": "available",
+    "pmid": "25903450",
+    "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jsr.12297",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P09": {
+    "summary": "In a four-month study of 28 people with chronic insomnia, participants received resistance exercise, stretching, or a control condition. Sleep was assessed with questionnaires, actigraphy, and laboratory recordings. Both active groups improved insomnia severity and some actigraphy measures compared with control. Resistance exercise and stretching did not differ significantly from each other, and laboratory sleep measures and quality of life showed no significant treatment differences.",
+    "summary_status": "available",
+    "pmid": "30328967",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30328967/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P10": {
+    "summary": "A pilot randomized trial assigned 37 inactive adults with insomnia to brief exercise integrated into daily life or sleep hygiene education. Participants in the exercise group practiced daily for eight weeks. The exercise group had lower Insomnia Severity Index scores during follow-up, with reported between-group effect sizes of 0.93 to 1.10, although the difference was not statistically significant at week eight. Sleep diaries and actigraphy showed no significant between-group differences.",
+    "summary_status": "available",
+    "pmid": "30312957",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30312957/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P11": {
+    "summary": "A randomized trial assigned 112 healthy volunteers aged 59 to 86 to Tai Chi Chih or health education, with 16 weeks of instruction and assessment nine weeks later. Among participants with moderate sleep complaints, those assigned to tai chi were more likely to improve below the study’s Pittsburgh Sleep Quality Index threshold than those assigned to education. The result concerns self-reported sleep quality in older adults with moderate complaints.",
+    "summary_status": "available",
+    "pmid": "18652095",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/18652095/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P12": {
+    "summary": "Researchers randomly assigned 123 older adults with chronic primary insomnia to cognitive behavioral therapy, Tai Chi Chih, or sleep education for four months, with follow-up at seven and 16 months. Cognitive behavioral therapy led to more insomnia remission and more sustained improvements in sleep quality than the other groups. Tai chi improved reported sleep quality versus sleep education without increasing insomnia remission. Laboratory sleep measures did not change.",
+    "summary_status": "available",
+    "pmid": "25142571",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/25142571/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P13": {
+    "summary": "In a randomized trial, 118 adults aged 60 to 92 took tai chi or low-impact exercise classes three times per week for 24 weeks. Compared with low-impact exercise, the tai chi group reported better sleep quality and less daytime sleepiness. Participants reported falling asleep about 18 minutes sooner (95% CI 7 to 29 minutes sooner) and sleeping about 48 minutes longer per night (95% CI 15 to 82 minutes longer).",
+    "summary_status": "available",
+    "pmid": "15161452",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/15161452/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P14": {
+    "summary": "Postmenopausal women aged 50 to 65 with insomnia were randomized to yoga, passive stretching, or a control group for four months. Researchers used questionnaires and also collected laboratory sleep recordings. Among the 44 participants who completed the study, insomnia severity improved more with yoga than with stretching or control. The yoga group also reported fewer menopausal symptoms and better quality of life than controls.",
+    "summary_status": "available",
+    "pmid": "22048261",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/22048261/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  },
+  "P15": {
+    "summary": "This exploratory analysis examined subjective sleep quality in 437 sedentary postmenopausal women with overweight or obesity. Participants were randomized to no exercise or one of three doses of moderate-intensity exercise for six months. Higher assigned exercise doses were associated with better scores on the self-reported sleep problems measure (dose-response trend p = 0.02). The sleep analysis was conducted after the trial was designed.",
+    "summary_status": "available",
+    "pmid": "22798253",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/22798253/",
+    "prompt_id": "SLEEP-LENS-S1 v2",
+    "generator": "ChatGPT",
+    "model_version": "unavailable",
+    "settings": "unavailable"
+  }
+}
