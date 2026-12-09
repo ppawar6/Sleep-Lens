@@ -67,6 +67,13 @@ Open `results/interactive_graphs.html` in a browser. Inspect `results/results.js
 
    This writes `results/final/model_results.json` only when both worksheets and all disagreements are resolved. It uses fixed seeds 17, 29, and 41, the same train-only source-unit text features for logistic regression and a two-step normalized source-graph propagation head for the GCN.
 
+To merge saved summaries supplied in the keyed summary file and regenerate worksheets:
+
+```powershell
+& '.venv\Scripts\python.exe' src\final_pipeline.py merge-summaries
+& '.venv\Scripts\python.exe' src\final_pipeline.py prepare-annotations
+```
+
 The final model path is intentionally annotation-gated. No credentials or live model calls are required for the preparation, graph, and agreement steps. Exact prompt text and provenance disclosures are in `prompts/FINAL_PROMPTS.md` and `data/provenance.json`.
 
 ## What the first evidence actually shows

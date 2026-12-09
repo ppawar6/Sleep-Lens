@@ -11,6 +11,26 @@
     "annotation_files": "annotations/pratiksha_annotations.csv and annotations/natalie_annotations.csv",
     "agreement_rule": "Raw agreement and unweighted Cohen's kappa are computed from the two original completed worksheets before adjudication.",
     "graph_rule": "Source and summary graphs are extracted independently from their own text; pilot status fields are not read by final_pipeline.py.",
-    "model_status": "Annotation-gated; no final metrics are claimed until two completed worksheets and adjudication are available."
+    "model_status": "Annotation-gated; no final metrics are claimed until two completed worksheets and adjudication are available.",
+    "summary_merge": {
+      "source_file": "C:/Users/HP LAPTOP/Downloads/Exercise_Sleep_GitHub_Package/exercise-sleep-summary-omissions/data/sleep_lens_summaries.json",
+      "paper_ids": [
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15"
+      ],
+      "prompt_id": "SLEEP-LENS-S1 v2",
+      "model_version": "unavailable",
+      "settings": "unavailable"
+    }
   }
 }

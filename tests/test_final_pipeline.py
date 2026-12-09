@@ -75,5 +75,16 @@ class FinalPipelineTests(unittest.TestCase):
             count = m.prepare_draft(self.data, pathlib.Path(d) / "draft.csv")
             self.assertEqual(count, 30)
 
+    def test_keyed_summary_merge_updates_only_additional_records(self):
+        with tempfile.TemporaryDirectory() as d:
+            corpus = pathlib.Path(d) / "final_corpus.json"
+            corpus.write_text((P / "data" / "final_corpus.json").read_text(encoding="utf-8"), encoding="utf-8")
+            merged = m.merge_summaries(corpus, P / "data" / "sleep_lens_summaries.json")
+            self.assertEqual(len(merged), 12)
+            data = json.loads(corpus.read_text(encoding="utf-8"))
+            p08 = next(p for p in data["additional"] if p["id"] == "P08")
+            self.assertEqual(p08["summary_status"], "available")
+            self.assertTrue(p08["summary"])
+
 
 if __name__ == "__main__": unittest.main()

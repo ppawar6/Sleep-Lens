@@ -171,6 +171,41 @@ def prepare_draft(data_path, out_path):
     return len(rows)
 
 
+def merge_summaries(corpus_path, summaries_path, provenance_path=None):
+    """Merge keyed saved summaries without changing source units or reviewer files."""
+    corpus_file = pathlib.Path(corpus_path)
+    raw = json.loads(corpus_file.read_text(encoding="utf-8"))
+    if not isinstance(raw, dict) or "additional" not in raw:
+        raise ValueError("Expected final_corpus.json wrapper with an additional list")
+    incoming = json.loads(pathlib.Path(summaries_path).read_text(encoding="utf-8"))
+    if isinstance(incoming, dict):
+        records = incoming
+    elif isinstance(incoming, list):
+        records = {r["id"]: r for r in incoming}
+    else:
+        raise ValueError("Summary input must be a paper-ID object or list")
+    expected = {f"P{i:02d}" for i in range(4, 16)}
+    missing = sorted(expected - set(records))
+    if missing: raise ValueError("Missing summary records: " + ", ".join(missing))
+    for paper in raw["additional"]:
+        pid = paper["id"]
+        if pid not in expected: continue
+        record = records[pid]
+        summary = str(record.get("summary", "")).strip()
+        status = str(record.get("summary_status", "")).strip()
+        if not summary or status != "available": raise ValueError(f"Summary not ready for {pid}")
+        paper["summary"] = summary
+        paper["summary_status"] = status
+        paper["summary_provenance"] = {k: record.get(k, "") for k in ("prompt_id", "generator", "model_version", "settings", "pmid", "source_url")}
+    corpus_file.write_text(json.dumps(raw, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if provenance_path:
+        pfile = pathlib.Path(provenance_path)
+        provenance = json.loads(pfile.read_text(encoding="utf-8"))
+        provenance.setdefault("final_mode", {})["summary_merge"] = {"source_file": str(pathlib.Path(summaries_path).as_posix()), "paper_ids": sorted(expected), "prompt_id": "SLEEP-LENS-S1 v2", "model_version": "unavailable", "settings": "unavailable"}
+        pfile.write_text(json.dumps(provenance, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return sorted(expected)
+
+
 def read_annotations(path, expected):
     with pathlib.Path(path).open(newline="", encoding="utf-8-sig") as f: rows = list(csv.DictReader(f))
     required = {"paper_id", "unit_id", "source_passage", "summary", "classification", "evidence", "rationale", "issue"}
@@ -229,6 +264,7 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="command", required=True)
     p = sub.add_parser("prepare-annotations"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--output", default=ROOT / "annotations")
     p = sub.add_parser("prepare-draft"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--output", default=ROOT / "annotations/pratiksha_annotation_draft.csv")
+    p = sub.add_parser("merge-summaries"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--summaries", default=ROOT / "data/sleep_lens_summaries.json"); p.add_argument("--provenance", default=ROOT / "data/provenance.json")
     p = sub.add_parser("agreement"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); p.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); p.add_argument("--output", default=ROOT / "results/final")
     p = sub.add_parser("graphs"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--output", default=ROOT / "results/final")
     p = sub.add_parser("import-adjudication"); p.add_argument("--disagreements", default=ROOT / "results/final/disagreements.csv"); p.add_argument("--decisions", required=True); p.add_argument("--output", default=ROOT / "annotations/adjudicated.json")
@@ -236,6 +272,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
     if args.command == "prepare-annotations": prepare_annotations(args.data, args.output)
     elif args.command == "prepare-draft": print(json.dumps({"draft_rows": prepare_draft(args.data, args.output)}))
+    elif args.command == "merge-summaries": print(json.dumps({"merged": merge_summaries(args.data, args.summaries, args.provenance)}))
     elif args.command == "agreement": print(json.dumps(agreement(args.data, args.pratiksha, args.natalie, args.output), indent=2))
     elif args.command == "graphs": print(json.dumps(run_graphs(args.data, args.output), indent=2))
     elif args.command == "import-adjudication": import_adjudication(args.disagreements, args.decisions, args.output)
