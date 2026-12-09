@@ -18,7 +18,13 @@ WORD_RE = re.compile(r"[A-Za-z0-9%]+")
 
 
 def read_json(path):
-    return json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    path = pathlib.Path(path)
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(data, dict) and "base" in data and "additional" in data:
+        base_path = path.parent / data["base"]
+        base = read_json(base_path)
+        return base + data["additional"]
+    return data
 
 
 def source_units(paper):
@@ -115,11 +121,54 @@ def write_graphml(nodes, edges, path):
 def prepare_annotations(data_path, out_dir):
     papers = read_json(data_path); out = pathlib.Path(out_dir); out.mkdir(parents=True, exist_ok=True)
     fields = ["paper_id", "unit_id", "source_passage", "summary", "classification", "evidence", "rationale", "issue"]
-    rows = [{"paper_id": p["id"], "unit_id": u["unit_id"], "source_passage": u["source_passage"], "summary": p["summary"], "classification": "", "evidence": "", "rationale": "", "issue": ""} for p in papers for u in source_units(p)]
+    base_rows = [{"paper_id": p["id"], "unit_id": u["unit_id"], "source_passage": u["source_passage"], "summary": p["summary"], "classification": "", "evidence": "", "rationale": "", "issue": ""} for p in papers for u in source_units(p)]
     for name in ("pratiksha", "natalie"):
-        with (out / f"{name}_annotations.csv").open("w", newline="", encoding="utf-8-sig") as f:
+        rows = [dict(row) for row in base_rows]
+        existing = {}
+        target = out / f"{name}_annotations.csv"
+        if target.exists():
+            with target.open(newline="", encoding="utf-8-sig") as f:
+                existing = {(r.get("paper_id", ""), r.get("unit_id", "")): r for r in csv.DictReader(f)}
+        for row in rows:
+            prior = existing.get((row["paper_id"], row["unit_id"]), {})
+            for key in ("classification", "evidence", "rationale", "issue"):
+                if prior.get(key, "").strip(): row[key] = prior[key]
+        with target.open("w", newline="", encoding="utf-8-sig") as f:
             w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); w.writerows(rows)
     (out / "README.md").write_text("# Independent annotation worksheets\n\nFill only one reviewer file. Use exactly the three labels and record a passage and rationale. These files are outside `results/` so generated outputs cannot overwrite them.\n\nLabels: **Preserved** = the summary conveys the unit accurately; **Consequential omission** = the summary omits or materially loses a detail needed to interpret the finding; **Reasonable compression** = shorter wording preserves the unit's meaning and decision-relevant qualification. Use `issue` for partial, contradictory, unsupported, or overweighted coverage.\n", encoding="utf-8")
+
+
+def prepare_draft(data_path, out_path):
+    papers = read_json(data_path)
+    special = {
+        "P01_C07": ("Reasonable compression", "monitored core temperature", "The summary retains core-temperature monitoring; the minimum 24-hour duration is a measurement detail that can be shortened without changing the main comparison.", ""),
+        "P01_C09": ("Consequential omission", "changes in objective sleep measures and temperature rhythms", "The summary mentions temperature-rhythm changes but drops the reported lower batyphase value and larger amplitude, losing direction-specific findings.", "Partial coverage"),
+        "P01_C10": ("Consequential omission", "temperature changes potentially contributing to the sleep response", "The summary mentions a possible temperature contribution but omits the reported correlation between insomnia evolution and night-time temperature measures.", "Partial coverage"),
+        "P02_C02": ("Reasonable compression", "Twenty-eight adults", "The summary retains the total adult sample and trial context; the subgroup count of 20 women can be shortened without changing the main comparison.", ""),
+        "P02_C03": ("Reasonable compression", "Twenty-eight adults", "The summary retains the adult population and sample size; the mean age is useful context but its omission does not change the reported intervention comparison.", ""),
+        "P02_C07": ("Consequential omission", "No supporting summary passage; unit absent.", "The summary says sleep duration increased but drops the reported 27.7-minute estimate and 95% confidence interval, so magnitude and uncertainty are unavailable.", ""),
+        "P02_C09": ("Consequential omission", "did not significantly change sleep efficiency or awakenings", "The summary reports null effects for efficiency and awakenings but omits the null wake-after-sleep-onset result and its estimate, leaving the sleep-quality interpretation incomplete.", "Partial coverage"),
+        "P03_C03": ("Reasonable compression", "320 adults aged 60 or older with chronic insomnia", "The summary preserves the total sample, age and insomnia population; the 80% women composition can be shortened without changing the trial's main comparison.", ""),
+        "P03_C08": ("Consequential omission", "better sleep efficiency", "The summary conveys improved sleep efficiency but drops the exercise-versus-control effect size and 95% confidence interval, which affects how large and certain the benefit appears.", "Partial coverage"),
+        "P03_C10": ("Consequential omission", "No supporting summary passage; unit absent.", "The summary reports sustained benefits but omits the authors' qualification that absolute improvements in sleep parameters were modest.", "")
+    }
+    fields = ["paper_id", "unit_id", "source_passage", "summary", "classification", "evidence", "rationale", "issue"]
+    rows = []
+    for p in papers:
+        for c in p.get("claims", []):
+            if not p.get("summary"):
+                continue
+            if c["id"] in special:
+                label, evidence, rationale, issue = special[c["id"]]
+            elif c.get("status") == "preserved":
+                label, evidence, rationale, issue = "Preserved", c.get("summary_evidence", ""), "The summary passage conveys the same unit meaning by direct wording or paraphrase.", ""
+            else:
+                label, evidence, rationale, issue = "Consequential omission", "No supporting summary passage; unit absent.", "The source unit is not stated in the summary and is needed to preserve an interpretation-relevant detail.", ""
+            rows.append({"paper_id": p["id"], "unit_id": c["id"], "source_passage": c["source_anchor"], "summary": p["summary"], "classification": label, "evidence": evidence, "rationale": rationale, "issue": issue})
+    out = pathlib.Path(out_path); out.parent.mkdir(parents=True, exist_ok=True)
+    with out.open("w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=fields); w.writeheader(); w.writerows(rows)
+    return len(rows)
 
 
 def read_annotations(path, expected):
@@ -169,7 +218,7 @@ def run_graphs(data_path, out_dir):
     for p in papers:
         for version in ("source", "summary"):
             nodes, edges = text_graph(p, version); write_graphml(nodes, edges, out / f"{p['id']}_{version}_final.graphml")
-            rows.append({"paper_id": p["id"], "version": version, **graph_stats(nodes, edges)})
+            rows.append({"paper_id": p["id"], "version": version, "source_status": p.get("source_status", "available"), "summary_status": p.get("summary_status", "available"), "ready_for_alignment": bool(p.get("summary")) and bool(p.get("claims")), **graph_stats(nodes, edges)})
         (out / f"{p['id']}_alignments.json").write_text(json.dumps(align_graphs(p), indent=2), encoding="utf-8")
     (out / "final_graph_statistics.json").write_text(json.dumps(rows, indent=2), encoding="utf-8")
     return rows
@@ -178,13 +227,15 @@ def run_graphs(data_path, out_dir):
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Sleep-Lens final pipeline; all commands are offline.")
     sub = ap.add_subparsers(dest="command", required=True)
-    p = sub.add_parser("prepare-annotations"); p.add_argument("--data", default=ROOT / "data/pilot.json"); p.add_argument("--output", default=ROOT / "annotations")
-    p = sub.add_parser("agreement"); p.add_argument("--data", default=ROOT / "data/pilot.json"); p.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); p.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); p.add_argument("--output", default=ROOT / "results/final")
-    p = sub.add_parser("graphs"); p.add_argument("--data", default=ROOT / "data/pilot.json"); p.add_argument("--output", default=ROOT / "results/final")
+    p = sub.add_parser("prepare-annotations"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--output", default=ROOT / "annotations")
+    p = sub.add_parser("prepare-draft"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--output", default=ROOT / "annotations/pratiksha_annotation_draft.csv")
+    p = sub.add_parser("agreement"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); p.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); p.add_argument("--output", default=ROOT / "results/final")
+    p = sub.add_parser("graphs"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--output", default=ROOT / "results/final")
     p = sub.add_parser("import-adjudication"); p.add_argument("--disagreements", default=ROOT / "results/final/disagreements.csv"); p.add_argument("--decisions", required=True); p.add_argument("--output", default=ROOT / "annotations/adjudicated.json")
-    p = sub.add_parser("finalize"); p.add_argument("--data", default=ROOT / "data/pilot.json"); p.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); p.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); p.add_argument("--adjudicated", default=ROOT / "annotations/adjudicated.json"); p.add_argument("--output", default=ROOT / "results/final")
+    p = sub.add_parser("finalize"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); p.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); p.add_argument("--adjudicated", default=ROOT / "annotations/adjudicated.json"); p.add_argument("--output", default=ROOT / "results/final")
     args = ap.parse_args(argv)
     if args.command == "prepare-annotations": prepare_annotations(args.data, args.output)
+    elif args.command == "prepare-draft": print(json.dumps({"draft_rows": prepare_draft(args.data, args.output)}))
     elif args.command == "agreement": print(json.dumps(agreement(args.data, args.pratiksha, args.natalie, args.output), indent=2))
     elif args.command == "graphs": print(json.dumps(run_graphs(args.data, args.output), indent=2))
     elif args.command == "import-adjudication": import_adjudication(args.disagreements, args.decisions, args.output)

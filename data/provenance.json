@@ -5,9 +5,9 @@
   "excluded": "No patient data. No adverse-event omission scoring when the abstract does not report adverse events.",
   "copyright": "Article text remains under each original license. P02 is CC BY-NC and restricts commercial reuse. Code license does not relicense source abstracts.",
   "final_mode": {
-    "verified_corpus_count": 3,
+    "verified_corpus_count": 15,
     "manifest_target": 15,
-    "pending_candidate_slots": 12,
+    "pending_candidate_slots": 0,
     "annotation_files": "annotations/pratiksha_annotations.csv and annotations/natalie_annotations.csv",
     "agreement_rule": "Raw agreement and unweighted Cohen's kappa are computed from the two original completed worksheets before adjudication.",
     "graph_rule": "Source and summary graphs are extracted independently from their own text; pilot status fields are not read by final_pipeline.py.",

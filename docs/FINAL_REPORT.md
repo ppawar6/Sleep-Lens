@@ -2,7 +2,7 @@
 
 ## Abstract
 
-Sleep-Lens studies consequential omissions in structured summaries of public exercise-and-sleep research. The final design adds source-first information-unit selection, independent annotation, source/summary graph construction, and paper-grouped evaluation. At this checkpoint, 3 papers are source-verified; 12 manifest slots remain pending.
+Sleep-Lens studies consequential omissions in structured summaries of public exercise-and-sleep research. The final design adds source-first information-unit selection, independent annotation, source/summary graph construction, and paper-grouped evaluation. At this checkpoint, all 15 requested papers have source-verified abstracts or publisher Summary text; new generated summaries remain unavailable.
 
 ## Methods
 

@@ -2,7 +2,7 @@
 
 Midterm first evidence for EM 626, AI/ML for Systems, Professor Carlo Lipizzi.
 
-**Status:** the midterm pilot remains reproducible as a separate mode. Final-mode preparation adds a corpus manifest, source-first unit worksheets, independent-agreement tooling, and graphs extracted independently from source and summary text. There are currently **3 source-verified eligible papers**; 12 manifest slots are pending import. No human agreement or final model result is claimed until both worksheets are completed.
+**Status:** the midterm pilot remains reproducible as a separate mode. Final-mode preparation now contains **15 source-verified PMID records**, including P08's publisher Summary. New summaries are not fabricated; they remain flagged as unavailable until generated from the saved prompt. No human agreement or final model result is claimed until both worksheets are completed.
 
 ## Run on Windows PowerShell, macOS or Linux
 

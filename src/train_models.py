@@ -96,5 +96,5 @@ def run(data, first, second, adjudicated, out_dir):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("--data", default=ROOT / "data/pilot.json"); ap.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); ap.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); ap.add_argument("--adjudicated", default=ROOT / "annotations/adjudicated.json"); ap.add_argument("--output", default=ROOT / "results/final"); args = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--data", default=ROOT / "data/final_corpus.json"); ap.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); ap.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); ap.add_argument("--adjudicated", default=ROOT / "annotations/adjudicated.json"); ap.add_argument("--output", default=ROOT / "results/final"); args = ap.parse_args()
     print(json.dumps(run(args.data, args.pratiksha, args.natalie, args.adjudicated, args.output), indent=2))

@@ -1,7 +1,7 @@
 # Sleep-Lens final presentation outline
 
 1. Question and consequential omission definition.
-2. Corpus manifest: 3 verified, 12 pending; inclusion/reuse protocol.
+2. Corpus manifest: 15 source-verified abstracts or publisher Summary records; inclusion/reuse protocol.
 3. Source-first unit selection and independent annotation workflow.
 4. Example: consequential omission versus reasonable compression.
 5. Independent source and summary graphs with evidence spans.

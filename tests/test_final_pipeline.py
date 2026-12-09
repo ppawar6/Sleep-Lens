@@ -56,5 +56,24 @@ class FinalPipelineTests(unittest.TestCase):
         x, vocab = tm.vectorize(texts, {"train"})
         self.assertIn("sleep", vocab); self.assertNotIn("unseenword", vocab); self.assertEqual(len(x[0]), len(x[1]))
 
+    def test_prepare_preserves_existing_rating_on_rerun(self):
+        with tempfile.TemporaryDirectory() as d:
+            m.prepare_annotations(self.data, d)
+            target = pathlib.Path(d) / "pratiksha_annotations.csv"
+            with target.open(encoding="utf-8-sig") as f:
+                rows = list(csv.DictReader(f))
+            rows[0]["classification"] = "Preserved"; rows[0]["evidence"] = "Twenty-four women"; rows[0]["rationale"] = "Existing reviewer entry"; rows[0]["issue"] = ""
+            with target.open("w", newline="", encoding="utf-8-sig") as f:
+                w = csv.DictWriter(f, fieldnames=rows[0].keys()); w.writeheader(); w.writerows(rows)
+            m.prepare_annotations(self.data, d)
+            with target.open(encoding="utf-8-sig") as f:
+                kept = list(csv.DictReader(f))[0]
+            self.assertEqual(kept["classification"], "Preserved"); self.assertEqual(kept["rationale"], "Existing reviewer entry")
+
+    def test_draft_contains_only_rows_with_saved_summary(self):
+        with tempfile.TemporaryDirectory() as d:
+            count = m.prepare_draft(self.data, pathlib.Path(d) / "draft.csv")
+            self.assertEqual(count, 30)
+
 
 if __name__ == "__main__": unittest.main()
