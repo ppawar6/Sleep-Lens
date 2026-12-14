@@ -106,10 +106,6 @@ The final adjudication labels 74 units Preserved, 30 Reasonable compression, and
 - `results/`: reproducible first evidence and review worksheet.
 - `docs/`: midterm scope, pipeline, GCN plan, presentation notes, disclosure and GitHub instructions.
 
-## Review before submission
-
-Read each source abstract and summary. Complete reviewer columns in a COPY of `results/annotation_review.csv` outside `results/` because rerunning overwrites generated files. Resolve disagreements and edit the canonical records in `data/pilot.json` if needed. Rerun the script after edits and update presentation numbers. Evidence anchors validate occurrence, not medical meaning. Add the partner's name to the presentation and document. Rehearse the 10-minute talk and submit slides/document to Canvas in advance using the actual Canvas deadline.
-
 ## Final evaluation boundary
 
 The primary target is consequential omission; Preserved and Reasonable compression remain visible in annotation and per-category counts. The preliminary fixed-graph run is preserved at `results/final/preliminary_model_results.json`: both models had mean macro-F1 about 0.486 and detected zero consequential omissions. The final trainable comparison is in `results/final/model_results.json` and `model_metric_summary.json`. Labels, summary node membership, graph differences and exact matching outputs never enter model inputs. Paper-grouped splits and train-only preprocessing are required.
