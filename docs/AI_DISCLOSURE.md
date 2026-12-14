@@ -1,3 +1,9 @@
 # AI assistance and current evidence status
 
-Pratiksha Pawar led the development and integration of the Sleep-Lens pipeline and verified its outputs. Generative AI was used to draft and review portions of the code, generate study summaries, and suggest initial annotation labels. Pratiksha checked her worksheet against the source passages and summaries and finalized her ratings. The two annotation sets were compared before adjudication and agreed on 89 of 114 units (78.1%, Cohen’s κ = 0.572). Pratiksha and Natalie Aragon jointly agreed on final labels for all 25 disputed units. The model evaluation and reader feedback used those agreed labels.
+The ChatGPT coding assistant authored the pilot summaries, structured information units, provisional alignments, code, figures and draft presentation materials in this session. The assistant checked source-text anchors and summary evidence against the saved texts. 
+
+The deterministic script replays saved outputs. It does not perform live LLM extraction, semantic omission detection or GCN inference. Provisional labels drive descriptive graph comparison and coverage figures. None of those label-derived values are suitable GCN inputs.
+
+Three papers were purposively selected for a feasibility demonstration. Information units were selected during development. The summaries have different source lengths and are not a controlled benchmark. The pilot cannot establish systematic bias, superiority of graph learning or clinical trustworthiness.
+
+All graphs concern a selected information-unit schema. Study-to-unit edges represent typed study attributes; intervention-to-outcome edges mean assessed_for, not a causal claim. The source-aligned summary graph excludes omitted units and does not exhaustively represent summary-only statements. Graph size reduction follows the alignment design.

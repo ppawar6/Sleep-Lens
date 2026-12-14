@@ -1,0 +1,95 @@
+{
+  "summary_fidelity_indicator": {
+    "value": 0.9122807017543859,
+    "numerator": 104,
+    "denominator": 114,
+    "definition": "Share of adjudicated units not labeled Consequential omission; descriptive summary-fidelity indicator, not clinical trust or model accuracy."
+  },
+  "label_counts": {
+    "Preserved": 74,
+    "Consequential omission": 10,
+    "Reasonable compression": 30
+  },
+  "feedback": [
+    {
+      "paper_id": "P01",
+      "unit_id": "P01_C09",
+      "label": "Consequential omission",
+      "source_passage": "batyphase value was lowered (p = 0.037) whereas its amplitude was larger",
+      "summary_passage": "Twenty-four women with insomnia were randomly assigned to 12 weeks of moderate-to-vigorous aerobic exercise or a control group. Researchers assessed sleep with the Insomnia Severity Index and actigraphy and monitored core temperature. Exercise was associated with improved insomnia symptoms and changes in objective sleep measures and temperature rhythms. The authors suggest aerobic exercise may help women with insomnia, with temperature changes potentially contributing to the sleep response.",
+      "reader_feedback": "Add the source detail ‘batyphase value was lowered (p = 0.037) whereas its amplitude was larger’ to the summary because it can change how a reader interprets the study or result."
+    },
+    {
+      "paper_id": "P01",
+      "unit_id": "P01_C10",
+      "label": "Consequential omission",
+      "source_passage": "tight correlation between the evolution of insomnia",
+      "summary_passage": "Twenty-four women with insomnia were randomly assigned to 12 weeks of moderate-to-vigorous aerobic exercise or a control group. Researchers assessed sleep with the Insomnia Severity Index and actigraphy and monitored core temperature. Exercise was associated with improved insomnia symptoms and changes in objective sleep measures and temperature rhythms. The authors suggest aerobic exercise may help women with insomnia, with temperature changes potentially contributing to the sleep response.",
+      "reader_feedback": "Add the source detail ‘tight correlation between the evolution of insomnia’ to the summary because it can change how a reader interprets the study or result."
+    },
+    {
+      "paper_id": "P02",
+      "unit_id": "P02_C07",
+      "label": "Consequential omission",
+      "source_passage": "27.7 min (95% CI: 2.3 to 52.4",
+      "summary_passage": "In a randomized crossover trial, 28 adults completed an evening sitting condition and a condition with three-minute bodyweight resistance breaks every 30 minutes over four hours. Wrist accelerometers and diaries assessed subsequent sleep. Activity breaks increased sleep duration on the intervention night compared with prolonged sitting, but did not significantly change sleep efficiency or awakenings. The findings concern a short intervention; the authors call for longer-term research.",
+      "reader_feedback": "Add the source detail ‘27.7 min (95% CI: 2.3 to 52.4’ to the summary because it can change how a reader interprets the study or result."
+    },
+    {
+      "paper_id": "P02",
+      "unit_id": "P02_C09",
+      "label": "Consequential omission",
+      "source_passage": "wake after sleep onset (1.0 min, 95% CI: -9.6 to 11.7, p=0.849)",
+      "summary_passage": "In a randomized crossover trial, 28 adults completed an evening sitting condition and a condition with three-minute bodyweight resistance breaks every 30 minutes over four hours. Wrist accelerometers and diaries assessed subsequent sleep. Activity breaks increased sleep duration on the intervention night compared with prolonged sitting, but did not significantly change sleep efficiency or awakenings. The findings concern a short intervention; the authors call for longer-term research.",
+      "reader_feedback": "Add the source detail ‘wake after sleep onset (1.0 min, 95% CI: -9.6 to 11.7, p=0.849)’ to the summary because it can change how a reader interprets the study or result."
+    },
+    {
+      "paper_id": "P03",
+      "unit_id": "P03_C08",
+      "label": "Consequential omission",
+      "source_passage": "+3.5%; 95% CI, 1.8-5.2",
+      "summary_passage": "A randomized trial compared 12 weeks of tai chi, conventional exercise, and no intervention in 320 adults aged 60 or older with chronic insomnia. Actigraphy showed better sleep efficiency and less wakefulness after sleep onset in both active groups compared with controls. Benefits remained at 24 months, and objective sleep outcomes did not differ significantly between the exercise groups. These results support further consideration of both approaches for older adults with insomnia.",
+      "reader_feedback": "Add the source detail ‘+3.5%; 95% CI, 1.8-5.2’ to the summary because it can change how a reader interprets the study or result."
+    },
+    {
+      "paper_id": "P03",
+      "unit_id": "P03_C10",
+      "label": "Consequential omission",
+      "source_passage": "absolute improvements in sleep parameters were modest",
+      "summary_passage": "A randomized trial compared 12 weeks of tai chi, conventional exercise, and no intervention in 320 adults aged 60 or older with chronic insomnia. Actigraphy showed better sleep efficiency and less wakefulness after sleep onset in both active groups compared with controls. Benefits remained at 24 months, and objective sleep outcomes did not differ significantly between the exercise groups. These results support further consideration of both approaches for older adults with insomnia.",
+      "reader_feedback": "Add the source detail ‘absolute improvements in sleep parameters were modest’ to the summary because it can change how a reader interprets the study or result."
+    },
+    {
+      "paper_id": "P04",
+      "unit_id": "P04_C03",
+      "label": "Consequential omission",
+      "source_passage": "four 30- to 40-minute endurance training sessions (low-impact aerobics; brisk walking) prescribed per week",
+      "summary_passage": "Forty-three sedentary adults aged 50 to 76 with moderate sleep complaints were randomized to 16 weeks of moderate-intensity exercise or a wait-list control. The exercise program prescribed four weekly sessions of walking or low-impact aerobics. At 16 weeks, the exercise group had a Pittsburgh Sleep Quality Index score 3.4 points lower than controls (95% CI 1.9 to 5.4 points). Participants also reported falling asleep sooner and sleeping longer.",
+      "reader_feedback": "Add the source detail ‘four 30- to 40-minute endurance training sessions (low-impact aerobics; brisk walking) prescribed per week’ to the summary because it can change how a reader interprets the study or result."
+    },
+    {
+      "paper_id": "P06",
+      "unit_id": "P06_C07",
+      "label": "Consequential omission",
+      "source_passage": "improve sleep, mood and quality of life",
+      "summary_passage": "Seventeen sedentary adults aged 55 or older with chronic insomnia were randomized to 16 weeks of aerobic exercise plus sleep hygiene or to a nonexercise activity plus the same sleep hygiene education. Self-reported sleep quality improved more with exercise on the overall Pittsburgh Sleep Quality Index and several subscales. Depressive symptoms and daytime sleepiness also declined relative to baseline in the exercise group. This was a small trial using questionnaire-based sleep outcomes.",
+      "reader_feedback": "Add the source detail ‘improve sleep, mood and quality of life’ to the summary because it can change how a reader interprets the study or result."
+    },
+    {
+      "paper_id": "P10",
+      "unit_id": "P10_C06",
+      "label": "Consequential omission",
+      "source_passage": "large between-group effect size of 0.93-1.10 at weeks two, four, six, and eight",
+      "summary_passage": "A pilot randomized trial assigned 37 inactive adults with insomnia to brief exercise integrated into daily life or sleep hygiene education. Participants in the exercise group practiced daily for eight weeks. The exercise group had lower Insomnia Severity Index scores during follow-up, with reported between-group effect sizes of 0.93 to 1.10, although the difference was not statistically significant at week eight. Sleep diaries and actigraphy showed no significant between-group differences.",
+      "reader_feedback": "Add the source detail ‘large between-group effect size of 0.93-1.10 at weeks two, four, six, and eight’ to the summary because it can change how a reader interprets the study or result."
+    },
+    {
+      "paper_id": "P13",
+      "unit_id": "P13_C03",
+      "label": "Consequential omission",
+      "source_passage": "Participants were randomized into tai chi or low-impact exercise and participated in a 60-minute session, three times per week, for 24 consecutive weeks",
+      "summary_passage": "In a randomized trial, 118 adults aged 60 to 92 took tai chi or low-impact exercise classes three times per week for 24 weeks. Compared with low-impact exercise, the tai chi group reported better sleep quality and less daytime sleepiness. Participants reported falling asleep about 18 minutes sooner (95% CI 7 to 29 minutes sooner) and sleeping about 48 minutes longer per night (95% CI 15 to 82 minutes longer).",
+      "reader_feedback": "Add the source detail ‘Participants were randomized into tai chi or low-impact exercise and participated in a 60-minute session, three times per week, for 24 consecutive weeks’ to the summary because it can change how a reader interprets the study or result."
+    }
+  ]
+}

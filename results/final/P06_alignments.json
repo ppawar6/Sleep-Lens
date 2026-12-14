@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "P06_C01",
+    "summary_id": "P06_S01",
+    "score": 0.7,
+    "source_evidence": "Seventeen sedentary adults aged >=55 years with insomnia",
+    "summary_evidence": "Seventeen sedentary adults aged 55 or older with chronic insomnia were randomized to 16 weeks of aerobic exercise plus sleep hygiene or to a nonexercise activity plus the same sleep hygiene education."
+  },
+  {
+    "source_id": "P06_C02",
+    "summary_id": "P06_S01",
+    "score": 0.4,
+    "source_evidence": "participated in a randomized controlled trial",
+    "summary_evidence": "Seventeen sedentary adults aged 55 or older with chronic insomnia were randomized to 16 weeks of aerobic exercise plus sleep hygiene or to a nonexercise activity plus the same sleep hygiene education."
+  },
+  {
+    "source_id": "P06_C03",
+    "summary_id": "P06_S01",
+    "score": 0.8333,
+    "source_evidence": "16 weeks of aerobic physical activity plus sleep hygiene",
+    "summary_evidence": "Seventeen sedentary adults aged 55 or older with chronic insomnia were randomized to 16 weeks of aerobic exercise plus sleep hygiene or to a nonexercise activity plus the same sleep hygiene education."
+  },
+  {
+    "source_id": "P06_C04",
+    "summary_id": "P06_S01",
+    "score": 0.6667,
+    "source_evidence": "comparing 16 weeks of aerobic physical activity plus sleep hygiene to non-physical activity plus sleep hygiene",
+    "summary_evidence": "Seventeen sedentary adults aged 55 or older with chronic insomnia were randomized to 16 weeks of aerobic exercise plus sleep hygiene or to a nonexercise activity plus the same sleep hygiene education."
+  },
+  {
+    "source_id": "P06_C05",
+    "summary_id": "P06_S04",
+    "score": 0.4286,
+    "source_evidence": "Outcomes included sleep quality, mood and quality of life questionnaires (PSQI, Epworth Sleepiness Scale [ESS]",
+    "summary_evidence": "This was a small trial using questionnaire-based sleep outcomes."
+  },
+  {
+    "source_id": "P06_C06",
+    "summary_id": "P06_S02",
+    "score": 0.2857,
+    "source_evidence": "improved in sleep quality on the global PSQI (p<.0001)",
+    "summary_evidence": "Self-reported sleep quality improved more with exercise on the overall Pittsburgh Sleep Quality Index and several subscales."
+  },
+  {
+    "source_id": "P06_C07",
+    "summary_id": "P06_S02",
+    "score": 0.3,
+    "source_evidence": "improve sleep, mood and quality of life",
+    "summary_evidence": "Self-reported sleep quality improved more with exercise on the overall Pittsburgh Sleep Quality Index and several subscales."
+  }
+]

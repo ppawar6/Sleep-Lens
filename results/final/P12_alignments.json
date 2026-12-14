@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "P12_C01",
+    "summary_id": "P12_S01",
+    "score": 1.0,
+    "source_evidence": "123 older adults with chronic and primary insomnia",
+    "summary_evidence": "Researchers randomly assigned 123 older adults with chronic primary insomnia to cognitive behavioral therapy, Tai Chi Chih, or sleep education for four months, with follow-up at seven and 16 months."
+  },
+  {
+    "source_id": "P12_C02",
+    "summary_id": "P12_S01",
+    "score": 0.5,
+    "source_evidence": "Random assignment to CBT, TCC, or SS for 2-hour group sessions weekly over 4 months with follow-up at 7 and 16 months",
+    "summary_evidence": "Researchers randomly assigned 123 older adults with chronic primary insomnia to cognitive behavioral therapy, Tai Chi Chih, or sleep education for four months, with follow-up at seven and 16 months."
+  },
+  {
+    "source_id": "P12_C03",
+    "summary_id": "P12_S01",
+    "score": 1.0,
+    "source_evidence": "CBT, Tai Chi Chih (TCC)",
+    "summary_evidence": "Researchers randomly assigned 123 older adults with chronic primary insomnia to cognitive behavioral therapy, Tai Chi Chih, or sleep education for four months, with follow-up at seven and 16 months."
+  },
+  {
+    "source_id": "P12_C04",
+    "summary_id": "P12_S01",
+    "score": 0.5,
+    "source_evidence": "sleep seminar education control (SS)",
+    "summary_evidence": "Researchers randomly assigned 123 older adults with chronic primary insomnia to cognitive behavioral therapy, Tai Chi Chih, or sleep education for four months, with follow-up at seven and 16 months."
+  },
+  {
+    "source_id": "P12_C05",
+    "summary_id": "P12_S02",
+    "score": 0.5714,
+    "source_evidence": "primary outcome of insomnia diagnosis, and secondary outcomes of sleep quality",
+    "summary_evidence": "Cognitive behavioral therapy led to more insomnia remission and more sustained improvements in sleep quality than the other groups."
+  },
+  {
+    "source_id": "P12_C06",
+    "summary_id": "P12_S02",
+    "score": 0.4167,
+    "source_evidence": "CBT was associated with a greater and more sustained improvement in sleep quality",
+    "summary_evidence": "Cognitive behavioral therapy led to more insomnia remission and more sustained improvements in sleep quality than the other groups."
+  },
+  {
+    "source_id": "P12_C07",
+    "summary_id": "P12_S04",
+    "score": 0.8,
+    "source_evidence": "PSG measures did not change",
+    "summary_evidence": "Laboratory sleep measures did not change."
+  }
+]

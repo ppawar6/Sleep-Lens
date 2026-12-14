@@ -1,0 +1,893 @@
+{
+  "base": "pilot.json",
+  "additional": [
+    {
+      "id": "P04",
+      "short": "King 1997",
+      "year": 1997,
+      "pmid": "8980207",
+      "doi": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8980207/",
+      "license": "Abstract verified in PubMed; full-text reuse unclear; local input only",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#8980207",
+      "summary": "Forty-three sedentary adults aged 50 to 76 with moderate sleep complaints were randomized to 16 weeks of moderate-intensity exercise or a wait-list control. The exercise program prescribed four weekly sessions of walking or low-impact aerobics. At 16 weeks, the exercise group had a Pittsburgh Sleep Quality Index score 3.4 points lower than controls (95% CI 1.9 to 5.4 points). Participants also reported falling asleep sooner and sleeping longer.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P04_C01",
+          "type": "population",
+          "text": "43 healthy sedentary adults aged 50–76 with moderate sleep complaints",
+          "source_anchor": "Volunteer sample of 29 women and 14 men (of 67 eligible subjects) aged 50 to 76 years",
+          "rationale": "Population size, age, activity level and sleep-complaint eligibility affect applicability."
+        },
+        {
+          "id": "P04_C02",
+          "type": "design",
+          "text": "Randomized controlled 16-week trial",
+          "source_anchor": "Randomized controlled trial of 16 weeks' duration",
+          "rationale": "Design and duration establish the comparison and follow-up."
+        },
+        {
+          "id": "P04_C03",
+          "type": "intervention",
+          "text": "Moderate-intensity endurance exercise four times weekly",
+          "source_anchor": "four 30- to 40-minute endurance training sessions (low-impact aerobics; brisk walking) prescribed per week",
+          "rationale": "Exercise dose and modality are needed to interpret the intervention."
+        },
+        {
+          "id": "P04_C04",
+          "type": "comparator",
+          "text": "Wait-listed control condition",
+          "source_anchor": "or to a wait-listed control condition",
+          "rationale": "The comparator defines the contrast for the effect."
+        },
+        {
+          "id": "P04_C05",
+          "type": "outcome",
+          "text": "Self-rated sleep measured by PSQI and sleep diaries",
+          "source_anchor": "Pittsburgh Sleep Quality Index (PSQI)",
+          "rationale": "Outcome instrument and subjective measurement determine what was assessed."
+        },
+        {
+          "id": "P04_C06",
+          "type": "effect_uncertainty",
+          "text": "PSQI posttest difference 3.4, p<.001, 95% CI 1.9–5.4",
+          "source_anchor": "mean posttest difference between conditions=3.4; P<.001; 95% confidence interval, 1.9-5.4",
+          "rationale": "Effect size and uncertainty are interpretation-critical."
+        },
+        {
+          "id": "P04_C07",
+          "type": "qualification",
+          "text": "Conclusion concerns self-rated sleep quality",
+          "source_anchor": "Older adults with moderate sleep complaints can improve self-rated sleep quality",
+          "rationale": "The qualification limits the claim to self-rated sleep."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "8980207",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/8980207/"
+      }
+    },
+    {
+      "id": "P05",
+      "short": "Reid 2008",
+      "year": 2008,
+      "pmid": "18840807",
+      "doi": "10.1093/gerona/63.9.997",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7182081/",
+      "license": "PMC/public abstract verified; reuse status requires local-input review",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#18840807",
+      "summary": "Sixty-six underactive adults aged 55 or older with mild to moderate chronic sleep complaints were randomized to 12 months of mainly moderate-intensity endurance exercise or health education. Laboratory sleep recordings showed less stage 1 sleep (between-group difference 2.3, 95% CI 0.7 to 4.0), more stage 2 sleep, and fewer early-night awakenings in the exercise group. Participants also reported less sleep disturbance and faster sleep onset. The authors characterized the improvements as modest.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P05_C01",
+          "type": "population",
+          "text": "66 underactive adults aged 55+ with chronic sleep complaints",
+          "source_anchor": "underactive adults 55 years old or older (n=66) with mild to moderate chronic sleep complaints",
+          "rationale": "Age, activity status, sample size and sleep complaints define the study population."
+        },
+        {
+          "id": "P05_C02",
+          "type": "design",
+          "text": "Randomized 12-month exercise versus health-education trial",
+          "source_anchor": "randomly assigned to a 12-month program",
+          "rationale": "Randomization, duration and comparator frame the evidence."
+        },
+        {
+          "id": "P05_C03",
+          "type": "intervention",
+          "text": "Primarily moderate-intensity endurance exercise",
+          "source_anchor": "primarily moderate-intensity endurance exercise",
+          "rationale": "Intervention type is needed for transferability."
+        },
+        {
+          "id": "P05_C04",
+          "type": "comparator",
+          "text": "Health education control",
+          "source_anchor": "or a health education control program",
+          "rationale": "The control condition is part of the causal comparison."
+        },
+        {
+          "id": "P05_C05",
+          "type": "outcome",
+          "text": "Polysomnographic sleep plus subjective sleep quality",
+          "source_anchor": "main outcome measure was polysomnographic sleep recordings, with additional measures of subjective sleep quality",
+          "rationale": "Objective and subjective outcome domains differ in interpretation."
+        },
+        {
+          "id": "P05_C06",
+          "type": "effect_uncertainty",
+          "text": "Stage 1, Stage 2 and awakening differences with CIs and p-values",
+          "source_anchor": "between-arm difference=2.3, 95% confidence interval [CI], 0.7-4.0; p=.03",
+          "rationale": "Reported effect magnitudes and uncertainty are decision-relevant."
+        },
+        {
+          "id": "P05_C07",
+          "type": "qualification",
+          "text": "Improvements were modest and included subjective measures",
+          "source_anchor": "improved some objective and subjective dimensions of sleep to a modest degree",
+          "rationale": "This qualifies the strength and breadth of the conclusion."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "18840807",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/18840807/"
+      }
+    },
+    {
+      "id": "P06",
+      "short": "Reid 2010",
+      "year": 2010,
+      "pmid": "20813580",
+      "doi": "10.1016/j.sleep.2010.04.014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2992829/",
+      "license": "PMC/public abstract verified; reuse status requires local-input review",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#20813580",
+      "summary": "Seventeen sedentary adults aged 55 or older with chronic insomnia were randomized to 16 weeks of aerobic exercise plus sleep hygiene or to a nonexercise activity plus the same sleep hygiene education. Self-reported sleep quality improved more with exercise on the overall Pittsburgh Sleep Quality Index and several subscales. Depressive symptoms and daytime sleepiness also declined relative to baseline in the exercise group. This was a small trial using questionnaire-based sleep outcomes.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P06_C01",
+          "type": "population",
+          "text": "17 sedentary adults aged at least 55 with chronic insomnia",
+          "source_anchor": "Seventeen sedentary adults aged >=55 years with insomnia",
+          "rationale": "Population and eligibility determine applicability."
+        },
+        {
+          "id": "P06_C02",
+          "type": "design",
+          "text": "Randomized controlled 16-week trial",
+          "source_anchor": "participated in a randomized controlled trial",
+          "rationale": "Design and duration define the comparison."
+        },
+        {
+          "id": "P06_C03",
+          "type": "intervention",
+          "text": "Aerobic physical activity plus sleep hygiene",
+          "source_anchor": "16 weeks of aerobic physical activity plus sleep hygiene",
+          "rationale": "Intervention includes both exercise and co-intervention."
+        },
+        {
+          "id": "P06_C04",
+          "type": "comparator",
+          "text": "Non-physical activity plus sleep hygiene",
+          "source_anchor": "comparing 16 weeks of aerobic physical activity plus sleep hygiene to non-physical activity plus sleep hygiene",
+          "rationale": "The comparator isolates the added exercise component."
+        },
+        {
+          "id": "P06_C05",
+          "type": "outcome",
+          "text": "PSQI, ESS and sleep-related questionnaire outcomes",
+          "source_anchor": "Outcomes included sleep quality, mood and quality of life questionnaires (PSQI, Epworth Sleepiness Scale [ESS]",
+          "rationale": "Outcome instruments and domains matter for interpretation."
+        },
+        {
+          "id": "P06_C06",
+          "type": "effect_uncertainty",
+          "text": "PSQI global score improved with p<.0001",
+          "source_anchor": "improved in sleep quality on the global PSQI (p<.0001)",
+          "rationale": "The primary reported effect and significance are consequential."
+        },
+        {
+          "id": "P06_C07",
+          "type": "qualification",
+          "text": "Findings include mood and quality-of-life outcomes beyond sleep",
+          "source_anchor": "improve sleep, mood and quality of life",
+          "rationale": "The scope of the conclusion should not be reduced to sleep alone."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "20813580",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/20813580/"
+      }
+    },
+    {
+      "id": "P07",
+      "short": "Passos 2010",
+      "year": 2010,
+      "pmid": "20572421",
+      "doi": "",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2883039/",
+      "license": "PMC/public abstract verified; reuse status requires local-input review",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#20572421",
+      "summary": "Forty-eight adults with chronic primary insomnia were randomized to a control group or one session of moderate aerobic, vigorous aerobic, or moderate resistance exercise. Sleep was assessed with laboratory recordings and diaries before and after the session. In the moderate aerobic group, laboratory recordings showed 55% shorter sleep onset, 30% less total wake time, 18% longer sleep, and 13% higher sleep efficiency. The findings describe an acute response.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P07_C01",
+          "type": "population",
+          "text": "48 chronic primary insomnia patients, 38 female",
+          "source_anchor": "Forty-eight insomnia patients, 38 female (mean age 44.4 +/- 8 y)",
+          "rationale": "Sample size, sex distribution and age describe the population."
+        },
+        {
+          "id": "P07_C02",
+          "type": "design",
+          "text": "Four-group acute exercise comparison",
+          "source_anchor": "randomly assigned to 4 groups",
+          "rationale": "The multi-arm design affects the comparison."
+        },
+        {
+          "id": "P07_C03",
+          "type": "intervention",
+          "text": "Moderate- and high-intensity aerobic and moderate resistance exercise",
+          "source_anchor": "moderate-intensity aerobic exercise (MAE), high-intensity aerobic exercise (HAE), and moderate-intensity resistance exercise (MRE)",
+          "rationale": "Exercise modality and intensity are central intervention details."
+        },
+        {
+          "id": "P07_C04",
+          "type": "comparator",
+          "text": "No-exercise control group",
+          "source_anchor": "control (CTR, n=12)",
+          "rationale": "The control is needed to interpret between-group effects."
+        },
+        {
+          "id": "P07_C05",
+          "type": "outcome",
+          "text": "Polysomnography and daily sleep log",
+          "source_anchor": "sleep pattern (by polysomnogram and daily sleep log)",
+          "rationale": "Objective and diary measures are distinct outcomes."
+        },
+        {
+          "id": "P07_C06",
+          "type": "effect_uncertainty",
+          "text": "Moderate aerobic exercise reduced SOL/TWT and increased TST/SE",
+          "source_anchor": "reduction in the sleep onset latency (SOL) (55%) and in the total wake time (TWT) (30%); increase in total sleep time (TST) (18%), and in the sleep efficiency (SE) (13%)",
+          "rationale": "Direction and magnitude of the acute effects are interpretation-critical."
+        },
+        {
+          "id": "P07_C07",
+          "type": "qualification",
+          "text": "Exercise was acute and also changed pre-sleep anxiety",
+          "source_anchor": "acute exercise",
+          "rationale": "Acute timing and anxiety effects qualify the conclusion."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "20572421",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/20572421/"
+      }
+    },
+    {
+      "id": "P08",
+      "short": "Hartescu 2015",
+      "year": 2015,
+      "pmid": "25903450",
+      "doi": "10.1111/jsr.12297",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jsr.12297",
+      "license": "Publisher Summary verified; reuse status unclear; source text retained in local input",
+      "eligibility": "eligible",
+      "reuse_verified": "publisher_summary_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#25903450",
+      "summary": "Forty-one inactive adults with insomnia were enrolled in a two-arm randomized trial of a monitored program targeting at least 150 minutes of moderate-to-vigorous activity per week for six months. At six months, the activity group’s Insomnia Severity Index score fell by an average of four points (p = 0.03). Depression and anxiety scores also declined, while daytime fatigue showed no significant effect. The reported changes were independent of measured light exposure.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P08_C01",
+          "type": "population",
+          "text": "41 inactive adults with insomnia; 30 female",
+          "source_anchor": "A two-armed parallel randomized controlled trial (N=41; 30 females)",
+          "rationale": "Sample size, sex distribution, inactivity and insomnia criteria define applicability."
+        },
+        {
+          "id": "P08_C02",
+          "type": "design",
+          "text": "Two-armed parallel randomized controlled trial",
+          "source_anchor": "A two-armed parallel randomized controlled trial",
+          "rationale": "Design establishes the comparison structure."
+        },
+        {
+          "id": "P08_C03",
+          "type": "intervention",
+          "text": "At least 150 minutes per week of moderate-to-vigorous physical activity for six months",
+          "source_anchor": "a monitored program of ≥150 min of moderate- to vigorous-intensity physical activity per week, for 6 months",
+          "rationale": "Exercise dose, intensity and duration are necessary to interpret the intervention."
+        },
+        {
+          "id": "P08_C04",
+          "type": "outcome",
+          "text": "Insomnia Severity Index at six months post-baseline",
+          "source_anchor": "The principal end-point was the Insomnia Severity Index at 6 months post-baseline",
+          "rationale": "Primary sleep outcome and time point define the main result."
+        },
+        {
+          "id": "P08_C05",
+          "type": "measurement",
+          "text": "Mood, fatigue and daytime sleepiness plus accelerometry and actigraphy",
+          "source_anchor": "Secondary outcomes included measures of mood, fatigue and daytime sleepiness. Activity and light exposure were monitored throughout the trial using accelerometry and actigraphy",
+          "rationale": "Secondary outcomes and measurement methods qualify what was measured."
+        },
+        {
+          "id": "P08_C06",
+          "type": "effect_uncertainty",
+          "text": "ISI decreased by an average of four points; F8,26=5.16, P=.03",
+          "source_anchor": "significantly reduced insomnia symptom severity (F_{8,26} = 5.16, P = 0.03), with an average reduction of four points",
+          "rationale": "Effect size and statistical result are interpretation-critical."
+        },
+        {
+          "id": "P08_C07",
+          "type": "effect_uncertainty",
+          "text": "Depression and anxiety scores also decreased; fatigue effect was not significant",
+          "source_anchor": "significantly reduced depression and anxiety scores ... Daytime fatigue showed no significant effect of the intervention",
+          "rationale": "Additional positive and null outcomes prevent overgeneralizing the sleep result."
+        },
+        {
+          "id": "P08_C08",
+          "type": "qualification",
+          "text": "Changes were independent of daily light exposure; adherence and retention were high",
+          "source_anchor": "All of the changes were independent of daily light exposure. Adherence and retention were high",
+          "rationale": "These qualifications affect interpretation of mechanism and implementation."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "25903450",
+        "source_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jsr.12297"
+      }
+    },
+    {
+      "id": "P09",
+      "short": "Cunha 2018",
+      "year": 2018,
+      "pmid": "30328967",
+      "doi": "10.1590/1516-4446-2018-0030",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6781703/",
+      "license": "PMC/public abstract verified; reuse status requires local-input review",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#30328967",
+      "summary": "In a four-month study of 28 people with chronic insomnia, participants received resistance exercise, stretching, or a control condition. Sleep was assessed with questionnaires, actigraphy, and laboratory recordings. Both active groups improved insomnia severity and some actigraphy measures compared with control. Resistance exercise and stretching did not differ significantly from each other, and laboratory sleep measures and quality of life showed no significant treatment differences.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P09_C01",
+          "type": "population",
+          "text": "28 chronic insomnia patients across three groups",
+          "source_anchor": "resistance exercise (n=10), stretching (n=10), and control (n=8)",
+          "rationale": "Group sizes and insomnia population define the comparison."
+        },
+        {
+          "id": "P09_C02",
+          "type": "design",
+          "text": "Three four-month treatment groups",
+          "source_anchor": "Three 4-month treatments included",
+          "rationale": "Duration and arms are needed to understand the trial."
+        },
+        {
+          "id": "P09_C03",
+          "type": "intervention",
+          "text": "Resistance exercise and stretching",
+          "source_anchor": "resistance exercise and stretching",
+          "rationale": "The two active interventions differ in mechanism and dose."
+        },
+        {
+          "id": "P09_C04",
+          "type": "outcome",
+          "text": "Polysomnography, actigraphy and questionnaires",
+          "source_anchor": "Sleep was evaluated with polysomnography, actigraphy, and questionnaires",
+          "rationale": "Multiple objective and subjective measures were used."
+        },
+        {
+          "id": "P09_C05",
+          "type": "effect_uncertainty",
+          "text": "Resistance exercise and stretching improved ISI and actigraphic sleep measures versus control",
+          "source_anchor": "led to significantly greater improvements in Insomnia Severity Index scores",
+          "rationale": "The direction and comparator of the reported effect are essential."
+        },
+        {
+          "id": "P09_C06",
+          "type": "qualification",
+          "text": "No significant polysomnography or quality-of-life differences",
+          "source_anchor": "No significant differences were observed in polysomnography or quality of life measures",
+          "rationale": "Null domains constrain the interpretation of benefit."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "30328967",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/30328967/"
+      }
+    },
+    {
+      "id": "P10",
+      "short": "Lu 2018",
+      "year": 2018,
+      "pmid": "30312957",
+      "doi": "10.1016/j.sleep.2018.07.025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30312957/",
+      "license": "Publisher abstract record; reuse status unclear; local input requested",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#30312957",
+      "summary": "A pilot randomized trial assigned 37 inactive adults with insomnia to brief exercise integrated into daily life or sleep hygiene education. Participants in the exercise group practiced daily for eight weeks. The exercise group had lower Insomnia Severity Index scores during follow-up, with reported between-group effect sizes of 0.93 to 1.10, although the difference was not statistically significant at week eight. Sleep diaries and actigraphy showed no significant between-group differences.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P10_C01",
+          "type": "population",
+          "text": "37 inactive adults with insomnia disorder",
+          "source_anchor": "37 physically inactive adults (mean age: 49.9 years; SD: 13.6 91.9% female) fulfilling the diagnostic criteria of insomnia disorder",
+          "rationale": "Population and diagnostic criteria determine applicability."
+        },
+        {
+          "id": "P10_C02",
+          "type": "design",
+          "text": "Pilot randomized controlled trial",
+          "source_anchor": "pilot randomized controlled trial",
+          "rationale": "Pilot status and randomization qualify the evidence."
+        },
+        {
+          "id": "P10_C03",
+          "type": "intervention",
+          "text": "Daily zero-time exercise after two training lessons for eight weeks",
+          "source_anchor": "practiced daily for eight weeks",
+          "rationale": "The novel exercise dose and delivery are central to the intervention."
+        },
+        {
+          "id": "P10_C04",
+          "type": "comparator",
+          "text": "Sleep hygiene education",
+          "source_anchor": "sleep hygiene education (SHE) groups",
+          "rationale": "Comparator is required to interpret the effect."
+        },
+        {
+          "id": "P10_C05",
+          "type": "outcome",
+          "text": "Insomnia Severity Index primary outcome; diary and actigraphy secondary outcomes",
+          "source_anchor": "primary outcome measure was the Insomnia Severity Index (ISI)",
+          "rationale": "Primary and secondary outcomes should be distinguished."
+        },
+        {
+          "id": "P10_C06",
+          "type": "effect_uncertainty",
+          "text": "ISI effect size 0.93–1.10 through week eight",
+          "source_anchor": "large between-group effect size of 0.93-1.10 at weeks two, four, six, and eight",
+          "rationale": "Magnitude and time points define the claimed benefit."
+        },
+        {
+          "id": "P10_C07",
+          "type": "qualification",
+          "text": "Secondary sleep parameters were null and efficacy was not significant at week eight",
+          "source_anchor": "no significant between-group differences were found in sleep parameters",
+          "rationale": "Null objective/diary outcomes and loss of significance are important qualifiers."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "30312957",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/30312957/"
+      }
+    },
+    {
+      "id": "P11",
+      "short": "Irwin 2008",
+      "year": 2008,
+      "pmid": "18652095",
+      "doi": "",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2491506/",
+      "license": "PMC/public abstract verified; reuse status requires local-input review",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#18652095",
+      "summary": "A randomized trial assigned 112 healthy volunteers aged 59 to 86 to Tai Chi Chih or health education, with 16 weeks of instruction and assessment nine weeks later. Among participants with moderate sleep complaints, those assigned to tai chi were more likely to improve below the study’s Pittsburgh Sleep Quality Index threshold than those assigned to education. The result concerns self-reported sleep quality in older adults with moderate complaints.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P11_C01",
+          "type": "population",
+          "text": "112 healthy adults aged 59–86 with moderate sleep complaints",
+          "source_anchor": "Volunteer sample of 112 healthy older adults, aged 59 to 86 years",
+          "rationale": "Age, health status and complaint threshold define applicability."
+        },
+        {
+          "id": "P11_C02",
+          "type": "design",
+          "text": "Randomized 25-week trial with 16 weeks teaching and later assessment",
+          "source_anchor": "16 weeks of teaching followed by practice and assessment 9 weeks later",
+          "rationale": "Intervention and assessment timing are interpretation-relevant."
+        },
+        {
+          "id": "P11_C03",
+          "type": "intervention",
+          "text": "Tai Chi Chih",
+          "source_anchor": "novel behavioral intervention, Tai Chi Chih",
+          "rationale": "Intervention identity is central."
+        },
+        {
+          "id": "P11_C04",
+          "type": "comparator",
+          "text": "Health education",
+          "source_anchor": "random allocation to Tai Chi Chih or health education",
+          "rationale": "Comparator defines the contrast."
+        },
+        {
+          "id": "P11_C05",
+          "type": "outcome",
+          "text": "PSQI sleep quality and treatment response",
+          "source_anchor": "sleep quality, as assessed by the Pittsburgh Sleep Quality Index (PSQI)",
+          "rationale": "Outcome and instrument define the measured sleep construct."
+        },
+        {
+          "id": "P11_C06",
+          "type": "effect_uncertainty",
+          "text": "Tai Chi Chih improved PSQI and response probability versus education",
+          "source_anchor": "more likely to achieve a treatment response",
+          "rationale": "Effect direction and response definition matter."
+        },
+        {
+          "id": "P11_C07",
+          "type": "qualification",
+          "text": "Participants had moderate complaints, not necessarily syndromal insomnia",
+          "source_anchor": "possibly before syndromal insomnia develops",
+          "rationale": "This limits generalization to diagnosed insomnia."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "18652095",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/18652095/"
+      }
+    },
+    {
+      "id": "P12",
+      "short": "Irwin 2014",
+      "year": 2014,
+      "pmid": "25142571",
+      "doi": "10.5665/sleep.4008",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4153053/",
+      "license": "PMC/public abstract verified; reuse status requires local-input review",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#25142571",
+      "summary": "Researchers randomly assigned 123 older adults with chronic primary insomnia to cognitive behavioral therapy, Tai Chi Chih, or sleep education for four months, with follow-up at seven and 16 months. Cognitive behavioral therapy led to more insomnia remission and more sustained improvements in sleep quality than the other groups. Tai chi improved reported sleep quality versus sleep education without increasing insomnia remission. Laboratory sleep measures did not change.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P12_C01",
+          "type": "population",
+          "text": "123 older adults with chronic primary insomnia",
+          "source_anchor": "123 older adults with chronic and primary insomnia",
+          "rationale": "Population and diagnosis determine applicability."
+        },
+        {
+          "id": "P12_C02",
+          "type": "design",
+          "text": "Comparative randomized trial with 7- and 16-month follow-up",
+          "source_anchor": "Random assignment to CBT, TCC, or SS for 2-hour group sessions weekly over 4 months with follow-up at 7 and 16 months",
+          "rationale": "Design and long follow-up are important qualifications."
+        },
+        {
+          "id": "P12_C03",
+          "type": "intervention",
+          "text": "Tai Chi Chih and cognitive behavioral therapy",
+          "source_anchor": "CBT, Tai Chi Chih (TCC)",
+          "rationale": "Active interventions differ and must not be collapsed."
+        },
+        {
+          "id": "P12_C04",
+          "type": "comparator",
+          "text": "Sleep seminar education control",
+          "source_anchor": "sleep seminar education control (SS)",
+          "rationale": "The control defines the comparison."
+        },
+        {
+          "id": "P12_C05",
+          "type": "outcome",
+          "text": "Insomnia diagnosis, sleep quality, PSG and symptoms",
+          "source_anchor": "primary outcome of insomnia diagnosis, and secondary outcomes of sleep quality",
+          "rationale": "Primary and secondary sleep outcomes differ."
+        },
+        {
+          "id": "P12_C06",
+          "type": "effect_uncertainty",
+          "text": "CBT had greater and sustained sleep improvements; TCC improved sleep quality versus SS",
+          "source_anchor": "CBT was associated with a greater and more sustained improvement in sleep quality",
+          "rationale": "Relative effects and durability are consequential."
+        },
+        {
+          "id": "P12_C07",
+          "type": "qualification",
+          "text": "PSG measures did not change",
+          "source_anchor": "PSG measures did not change",
+          "rationale": "The objective null result qualifies subjective improvements."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "25142571",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/25142571/"
+      }
+    },
+    {
+      "id": "P13",
+      "short": "Li 2004",
+      "year": 2004,
+      "pmid": "15161452",
+      "doi": "10.1111/j.1532-5415.2004.52255.x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15161452/",
+      "license": "Publisher abstract record; reuse status unclear; local input requested",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#15161452",
+      "summary": "In a randomized trial, 118 adults aged 60 to 92 took tai chi or low-impact exercise classes three times per week for 24 weeks. Compared with low-impact exercise, the tai chi group reported better sleep quality and less daytime sleepiness. Participants reported falling asleep about 18 minutes sooner (95% CI 7 to 29 minutes sooner) and sleeping about 48 minutes longer per night (95% CI 15 to 82 minutes longer).",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P13_C01",
+          "type": "population",
+          "text": "118 adults aged 60–92 with moderate sleep complaints",
+          "source_anchor": "One hundred eighteen women and men aged 60 to 92",
+          "rationale": "Population age and complaint threshold affect applicability."
+        },
+        {
+          "id": "P13_C02",
+          "type": "design",
+          "text": "Randomized 24-week controlled trial",
+          "source_anchor": "Randomized, controlled trial",
+          "rationale": "Design and duration frame the findings."
+        },
+        {
+          "id": "P13_C03",
+          "type": "intervention",
+          "text": "Tai chi 60 minutes three times weekly",
+          "source_anchor": "Participants were randomized into tai chi or low-impact exercise and participated in a 60-minute session, three times per week, for 24 consecutive weeks",
+          "rationale": "Dose and modality are necessary for interpretation."
+        },
+        {
+          "id": "P13_C04",
+          "type": "comparator",
+          "text": "Low-impact exercise",
+          "source_anchor": "tai chi or low-impact exercise",
+          "rationale": "Active comparator affects the interpretation of benefit."
+        },
+        {
+          "id": "P13_C05",
+          "type": "outcome",
+          "text": "PSQI subscales, PSQI global score and ESS",
+          "source_anchor": "Primary outcome measures were the seven subscales of the Pittsburgh Sleep Quality Index (PSQI), PSQI global score, and Epworth Sleepiness Scale (ESS)",
+          "rationale": "Outcome instruments and domains define the result."
+        },
+        {
+          "id": "P13_C06",
+          "type": "effect_uncertainty",
+          "text": "Tai chi reduced latency by about 18 minutes and increased duration by about 48 minutes with CIs",
+          "source_anchor": "sleep-onset latency of about 18 minutes less per night (95% confidence interval (CI)=-28.64 to -7.12) and sleep duration of about 48 minutes more per night (95% CI=14.71-82.41)",
+          "rationale": "Magnitude and uncertainty are interpretation-critical."
+        },
+        {
+          "id": "P13_C07",
+          "type": "qualification",
+          "text": "Conclusion concerns self-rated sleep in sleep-disturbed older adults",
+          "source_anchor": "improve self-rated sleep quality",
+          "rationale": "The conclusion is limited to self-rated sleep."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "15161452",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/15161452/"
+      }
+    },
+    {
+      "id": "P14",
+      "short": "Afonso 2012",
+      "year": 2012,
+      "pmid": "22048261",
+      "doi": "10.1097/gme.0b013e318228225f",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22048261/",
+      "license": "Publisher abstract record; reuse status unclear; local input requested",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#22048261",
+      "summary": "Postmenopausal women aged 50 to 65 with insomnia were randomized to yoga, passive stretching, or a control group for four months. Researchers used questionnaires and also collected laboratory sleep recordings. Among the 44 participants who completed the study, insomnia severity improved more with yoga than with stretching or control. The yoga group also reported fewer menopausal symptoms and better quality of life than controls.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P14_C01",
+          "type": "population",
+          "text": "Postmenopausal women aged 50–65 with insomnia",
+          "source_anchor": "Postmenopausal women ... who were 50 to 65 years old ... and who had a diagnosis of insomnia",
+          "rationale": "Population and diagnosis define applicability."
+        },
+        {
+          "id": "P14_C02",
+          "type": "design",
+          "text": "Three-group randomized clinical trial lasting four months",
+          "source_anchor": "randomly assigned to one of three groups",
+          "rationale": "Design and duration define the comparison."
+        },
+        {
+          "id": "P14_C03",
+          "type": "intervention",
+          "text": "Yoga practice",
+          "source_anchor": "yoga",
+          "rationale": "Intervention identity is central."
+        },
+        {
+          "id": "P14_C04",
+          "type": "comparator",
+          "text": "Control and passive stretching groups",
+          "source_anchor": "control, passive stretching, and yoga",
+          "rationale": "Both comparator conditions matter."
+        },
+        {
+          "id": "P14_C05",
+          "type": "outcome",
+          "text": "Insomnia severity, daytime sleepiness and polysomnography",
+          "source_anchor": "insomnia severity, daytime sleepiness, and stress. The volunteers also underwent polysomnography",
+          "rationale": "Measured sleep outcomes include subjective and objective domains."
+        },
+        {
+          "id": "P14_C06",
+          "type": "effect_uncertainty",
+          "text": "Yoga reduced insomnia severity more than both comparator groups",
+          "source_anchor": "reduction in insomnia severity in the yoga group was significantly higher than that in the control and passive-stretching groups",
+          "rationale": "Relative effect and significance are consequential."
+        },
+        {
+          "id": "P14_C07",
+          "type": "qualification",
+          "text": "Study also evaluated climacteric symptoms and quality of life",
+          "source_anchor": "reducing insomnia and menopausal symptoms as well as improving quality of life",
+          "rationale": "The conclusion includes non-sleep outcomes and menopausal context."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "22048261",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/22048261/"
+      }
+    },
+    {
+      "id": "P15",
+      "short": "Kline 2012",
+      "year": 2012,
+      "pmid": "22798253",
+      "doi": "10.1136/bmjopen-2012-001044",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3400065/",
+      "license": "PMC/public abstract verified; reuse status requires local-input review",
+      "eligibility": "eligible",
+      "reuse_verified": "abstract_verified_local_only",
+      "source_status": "available_abstract",
+      "source_text_path": "data/local_inputs/pubmed_abstracts.json#22798253",
+      "summary": "This exploratory analysis examined subjective sleep quality in 437 sedentary postmenopausal women with overweight or obesity. Participants were randomized to no exercise or one of three doses of moderate-intensity exercise for six months. Higher assigned exercise doses were associated with better scores on the self-reported sleep problems measure (dose-response trend p = 0.02). The sleep analysis was conducted after the trial was designed.",
+      "summary_status": "available",
+      "claims": [
+        {
+          "id": "P15_C01",
+          "type": "population",
+          "text": "437 sedentary overweight/obese postmenopausal women",
+          "source_anchor": "437 sedentary overweight/obese postmenopausal women",
+          "rationale": "Population characteristics affect applicability."
+        },
+        {
+          "id": "P15_C02",
+          "type": "design",
+          "text": "Parallel-group randomized trial with six-month treatments",
+          "source_anchor": "Parallel-group randomised controlled trial",
+          "rationale": "Design and duration frame the evidence."
+        },
+        {
+          "id": "P15_C03",
+          "type": "intervention",
+          "text": "Three moderate-intensity exercise doses",
+          "source_anchor": "one of three dosages of moderate-intensity exercise",
+          "rationale": "Dose-response design is central."
+        },
+        {
+          "id": "P15_C04",
+          "type": "comparator",
+          "text": "Non-exercise control",
+          "source_anchor": "a non-exercise control treatment",
+          "rationale": "Control condition defines the contrast."
+        },
+        {
+          "id": "P15_C05",
+          "type": "outcome",
+          "text": "Medical Outcomes Study Sleep Problems Index at six months",
+          "source_anchor": "Sleep Problems Index from the 6-item Medical Outcomes Study Sleep Scale",
+          "rationale": "Outcome instrument and time point define the measured result."
+        },
+        {
+          "id": "P15_C06",
+          "type": "effect_uncertainty",
+          "text": "Dose-response improvement and lower odds of significant sleep disturbance",
+          "source_anchor": "with a significant dose-response trend observed (p=0.02)",
+          "rationale": "Trend, effect estimates and odds ratios are interpretation-critical."
+        },
+        {
+          "id": "P15_C07",
+          "type": "qualification",
+          "text": "Sleep analysis was post hoc and not explained by weight loss or fitness changes",
+          "source_anchor": "This objective represents a post hoc assessment",
+          "rationale": "Post hoc status and mechanism findings qualify interpretation."
+        }
+      ],
+      "summary_provenance": {
+        "prompt_id": "SLEEP-LENS-S1 v2",
+        "generator": "ChatGPT",
+        "model_version": "unavailable",
+        "settings": "unavailable",
+        "pmid": "22798253",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/22798253/"
+      }
+    }
+  ]
+}

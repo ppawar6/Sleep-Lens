@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "P11_C01",
+    "summary_id": "P11_S01",
+    "score": 0.6,
+    "source_evidence": "Volunteer sample of 112 healthy older adults, aged 59 to 86 years",
+    "summary_evidence": "A randomized trial assigned 112 healthy volunteers aged 59 to 86 to Tai Chi Chih or health education, with 16 weeks of instruction and assessment nine weeks later."
+  },
+  {
+    "source_id": "P11_C02",
+    "summary_id": "P11_S01",
+    "score": 0.7273,
+    "source_evidence": "16 weeks of teaching followed by practice and assessment 9 weeks later",
+    "summary_evidence": "A randomized trial assigned 112 healthy volunteers aged 59 to 86 to Tai Chi Chih or health education, with 16 weeks of instruction and assessment nine weeks later."
+  },
+  {
+    "source_id": "P11_C03",
+    "summary_id": "P11_S01",
+    "score": 1.0,
+    "source_evidence": "novel behavioral intervention, Tai Chi Chih",
+    "summary_evidence": "A randomized trial assigned 112 healthy volunteers aged 59 to 86 to Tai Chi Chih or health education, with 16 weeks of instruction and assessment nine weeks later."
+  },
+  {
+    "source_id": "P11_C04",
+    "summary_id": "P11_S01",
+    "score": 1.0,
+    "source_evidence": "random allocation to Tai Chi Chih or health education",
+    "summary_evidence": "A randomized trial assigned 112 healthy volunteers aged 59 to 86 to Tai Chi Chih or health education, with 16 weeks of instruction and assessment nine weeks later."
+  },
+  {
+    "source_id": "P11_C05",
+    "summary_id": "P11_S03",
+    "score": 0.3333,
+    "source_evidence": "sleep quality, as assessed by the Pittsburgh Sleep Quality Index (PSQI)",
+    "summary_evidence": "The result concerns self-reported sleep quality in older adults with moderate complaints."
+  },
+  {
+    "source_id": "P11_C06",
+    "summary_id": "P11_S01",
+    "score": 0.5,
+    "source_evidence": "more likely to achieve a treatment response",
+    "summary_evidence": "A randomized trial assigned 112 healthy volunteers aged 59 to 86 to Tai Chi Chih or health education, with 16 weeks of instruction and assessment nine weeks later."
+  },
+  {
+    "source_id": "P11_C07",
+    "summary_id": "P11_S02",
+    "score": 0.375,
+    "source_evidence": "possibly before syndromal insomnia develops",
+    "summary_evidence": "Among participants with moderate sleep complaints, those assigned to tai chi were more likely to improve below the study\u2019s Pittsburgh Sleep Quality Index threshold than those assigned to education."
+  }
+]

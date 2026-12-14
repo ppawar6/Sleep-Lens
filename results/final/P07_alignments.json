@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "P07_C01",
+    "summary_id": "P07_S01",
+    "score": 0.4286,
+    "source_evidence": "Forty-eight insomnia patients, 38 female (mean age 44.4 +/- 8 y)",
+    "summary_evidence": "Forty-eight adults with chronic primary insomnia were randomized to a control group or one session of moderate aerobic, vigorous aerobic, or moderate resistance exercise."
+  },
+  {
+    "source_id": "P07_C02",
+    "summary_id": "P07_S01",
+    "score": 0.4,
+    "source_evidence": "randomly assigned to 4 groups",
+    "summary_evidence": "Forty-eight adults with chronic primary insomnia were randomized to a control group or one session of moderate aerobic, vigorous aerobic, or moderate resistance exercise."
+  },
+  {
+    "source_id": "P07_C03",
+    "summary_id": "P07_S01",
+    "score": 0.5714,
+    "source_evidence": "moderate-intensity aerobic exercise (MAE), high-intensity aerobic exercise (HAE), and moderate-intensity resistance exercise (MRE)",
+    "summary_evidence": "Forty-eight adults with chronic primary insomnia were randomized to a control group or one session of moderate aerobic, vigorous aerobic, or moderate resistance exercise."
+  },
+  {
+    "source_id": "P07_C04",
+    "summary_id": "P07_S01",
+    "score": 0.75,
+    "source_evidence": "control (CTR, n=12)",
+    "summary_evidence": "Forty-eight adults with chronic primary insomnia were randomized to a control group or one session of moderate aerobic, vigorous aerobic, or moderate resistance exercise."
+  },
+  {
+    "source_id": "P07_C05",
+    "summary_id": "P07_S02",
+    "score": 0.4,
+    "source_evidence": "sleep pattern (by polysomnogram and daily sleep log)",
+    "summary_evidence": "Sleep was assessed with laboratory recordings and diaries before and after the session."
+  },
+  {
+    "source_id": "P07_C06",
+    "summary_id": "P07_S01",
+    "score": 0.3,
+    "source_evidence": "reduction in the sleep onset latency (SOL) (55%) and in the total wake time (TWT) (30%); increase in total sleep time (TST) (18%), and in the sleep efficiency (SE) (13%)",
+    "summary_evidence": "Forty-eight adults with chronic primary insomnia were randomized to a control group or one session of moderate aerobic, vigorous aerobic, or moderate resistance exercise."
+  },
+  {
+    "source_id": "P07_C07",
+    "summary_id": "P07_S02",
+    "score": 0.3333,
+    "source_evidence": "acute exercise",
+    "summary_evidence": "Sleep was assessed with laboratory recordings and diaries before and after the session."
+  }
+]

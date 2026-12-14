@@ -1,0 +1,44 @@
+[
+  {
+    "source_id": "P09_C01",
+    "summary_id": "P09_S01",
+    "score": 0.4286,
+    "source_evidence": "resistance exercise (n=10), stretching (n=10), and control (n=8)",
+    "summary_evidence": "In a four-month study of 28 people with chronic insomnia, participants received resistance exercise, stretching, or a control condition."
+  },
+  {
+    "source_id": "P09_C02",
+    "summary_id": "P09_S01",
+    "score": 0.4,
+    "source_evidence": "Three 4-month treatments included",
+    "summary_evidence": "In a four-month study of 28 people with chronic insomnia, participants received resistance exercise, stretching, or a control condition."
+  },
+  {
+    "source_id": "P09_C03",
+    "summary_id": "P09_S04",
+    "score": 1.0,
+    "source_evidence": "resistance exercise and stretching",
+    "summary_evidence": "Resistance exercise and stretching did not differ significantly from each other, and laboratory sleep measures and quality of life showed no significant treatment differences."
+  },
+  {
+    "source_id": "P09_C04",
+    "summary_id": "P09_S02",
+    "score": 0.75,
+    "source_evidence": "Sleep was evaluated with polysomnography, actigraphy, and questionnaires",
+    "summary_evidence": "Sleep was assessed with questionnaires, actigraphy, and laboratory recordings."
+  },
+  {
+    "source_id": "P09_C05",
+    "summary_id": "P09_S04",
+    "score": 0.5455,
+    "source_evidence": "led to significantly greater improvements in Insomnia Severity Index scores",
+    "summary_evidence": "Resistance exercise and stretching did not differ significantly from each other, and laboratory sleep measures and quality of life showed no significant treatment differences."
+  },
+  {
+    "source_id": "P09_C06",
+    "summary_id": "P09_S04",
+    "score": 0.75,
+    "source_evidence": "No significant differences were observed in polysomnography or quality of life measures",
+    "summary_evidence": "Resistance exercise and stretching did not differ significantly from each other, and laboratory sleep measures and quality of life showed no significant treatment differences."
+  }
+]

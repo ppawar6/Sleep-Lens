@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "P04_C01",
+    "summary_id": "P04_S01",
+    "score": 0.8182,
+    "source_evidence": "Volunteer sample of 29 women and 14 men (of 67 eligible subjects) aged 50 to 76 years",
+    "summary_evidence": "Forty-three sedentary adults aged 50 to 76 with moderate sleep complaints were randomized to 16 weeks of moderate-intensity exercise or a wait-list control."
+  },
+  {
+    "source_id": "P04_C02",
+    "summary_id": "P04_S01",
+    "score": 0.4,
+    "source_evidence": "Randomized controlled trial of 16 weeks' duration",
+    "summary_evidence": "Forty-three sedentary adults aged 50 to 76 with moderate sleep complaints were randomized to 16 weeks of moderate-intensity exercise or a wait-list control."
+  },
+  {
+    "source_id": "P04_C03",
+    "summary_id": "P04_S01",
+    "score": 0.4286,
+    "source_evidence": "four 30- to 40-minute endurance training sessions (low-impact aerobics; brisk walking) prescribed per week",
+    "summary_evidence": "Forty-three sedentary adults aged 50 to 76 with moderate sleep complaints were randomized to 16 weeks of moderate-intensity exercise or a wait-list control."
+  },
+  {
+    "source_id": "P04_C04",
+    "summary_id": "P04_S01",
+    "score": 0.5,
+    "source_evidence": "or to a wait-listed control condition",
+    "summary_evidence": "Forty-three sedentary adults aged 50 to 76 with moderate sleep complaints were randomized to 16 weeks of moderate-intensity exercise or a wait-list control."
+  },
+  {
+    "source_id": "P04_C05",
+    "summary_id": "P04_S01",
+    "score": 0.125,
+    "source_evidence": "Pittsburgh Sleep Quality Index (PSQI)",
+    "summary_evidence": "Forty-three sedentary adults aged 50 to 76 with moderate sleep complaints were randomized to 16 weeks of moderate-intensity exercise or a wait-list control."
+  },
+  {
+    "source_id": "P04_C06",
+    "summary_id": "P04_S03",
+    "score": 0.5833,
+    "source_evidence": "mean posttest difference between conditions=3.4; P<.001; 95% confidence interval, 1.9-5.4",
+    "summary_evidence": "At 16 weeks, the exercise group had a Pittsburgh Sleep Quality Index score 3.4 points lower than controls (95% CI 1.9 to 5.4 points)."
+  },
+  {
+    "source_id": "P04_C07",
+    "summary_id": "P04_S03",
+    "score": 0.3333,
+    "source_evidence": "Older adults with moderate sleep complaints can improve self-rated sleep quality",
+    "summary_evidence": "At 16 weeks, the exercise group had a Pittsburgh Sleep Quality Index score 3.4 points lower than controls (95% CI 1.9 to 5.4 points)."
+  }
+]

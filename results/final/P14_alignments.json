@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "P14_C01",
+    "summary_id": "P14_S01",
+    "score": 1.0,
+    "source_evidence": "Postmenopausal women ... who were 50 to 65 years old ... and who had a diagnosis of insomnia",
+    "summary_evidence": "Postmenopausal women aged 50 to 65 with insomnia were randomized to yoga, passive stretching, or a control group for four months."
+  },
+  {
+    "source_id": "P14_C02",
+    "summary_id": "P14_S01",
+    "score": 0.5,
+    "source_evidence": "randomly assigned to one of three groups",
+    "summary_evidence": "Postmenopausal women aged 50 to 65 with insomnia were randomized to yoga, passive stretching, or a control group for four months."
+  },
+  {
+    "source_id": "P14_C03",
+    "summary_id": "P14_S01",
+    "score": 0.5,
+    "source_evidence": "yoga",
+    "summary_evidence": "Postmenopausal women aged 50 to 65 with insomnia were randomized to yoga, passive stretching, or a control group for four months."
+  },
+  {
+    "source_id": "P14_C04",
+    "summary_id": "P14_S01",
+    "score": 0.6,
+    "source_evidence": "control, passive stretching, and yoga",
+    "summary_evidence": "Postmenopausal women aged 50 to 65 with insomnia were randomized to yoga, passive stretching, or a control group for four months."
+  },
+  {
+    "source_id": "P14_C05",
+    "summary_id": "P14_S03",
+    "score": 0.3333,
+    "source_evidence": "insomnia severity, daytime sleepiness, and stress. The volunteers also underwent polysomnography",
+    "summary_evidence": "Among the 44 participants who completed the study, insomnia severity improved more with yoga than with stretching or control."
+  },
+  {
+    "source_id": "P14_C06",
+    "summary_id": "P14_S03",
+    "score": 0.5556,
+    "source_evidence": "reduction in insomnia severity in the yoga group was significantly higher than that in the control and passive-stretching groups",
+    "summary_evidence": "Among the 44 participants who completed the study, insomnia severity improved more with yoga than with stretching or control."
+  },
+  {
+    "source_id": "P14_C07",
+    "summary_id": "P14_S04",
+    "score": 0.6667,
+    "source_evidence": "reducing insomnia and menopausal symptoms as well as improving quality of life",
+    "summary_evidence": "The yoga group also reported fewer menopausal symptoms and better quality of life than controls."
+  }
+]

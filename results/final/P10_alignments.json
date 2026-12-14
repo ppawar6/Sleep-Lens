@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "P10_C01",
+    "summary_id": "P10_S01",
+    "score": 0.8333,
+    "source_evidence": "37 physically inactive adults (mean age: 49.9 years; SD: 13.6 91.9% female) fulfilling the diagnostic criteria of insomnia disorder",
+    "summary_evidence": "A pilot randomized trial assigned 37 inactive adults with insomnia to brief exercise integrated into daily life or sleep hygiene education."
+  },
+  {
+    "source_id": "P10_C02",
+    "summary_id": "P10_S01",
+    "score": 0.75,
+    "source_evidence": "pilot randomized controlled trial",
+    "summary_evidence": "A pilot randomized trial assigned 37 inactive adults with insomnia to brief exercise integrated into daily life or sleep hygiene education."
+  },
+  {
+    "source_id": "P10_C03",
+    "summary_id": "P10_S02",
+    "score": 0.4545,
+    "source_evidence": "practiced daily for eight weeks",
+    "summary_evidence": "Participants in the exercise group practiced daily for eight weeks."
+  },
+  {
+    "source_id": "P10_C04",
+    "summary_id": "P10_S01",
+    "score": 1.0,
+    "source_evidence": "sleep hygiene education (SHE) groups",
+    "summary_evidence": "A pilot randomized trial assigned 37 inactive adults with insomnia to brief exercise integrated into daily life or sleep hygiene education."
+  },
+  {
+    "source_id": "P10_C05",
+    "summary_id": "P10_S03",
+    "score": 0.3,
+    "source_evidence": "primary outcome measure was the Insomnia Severity Index (ISI)",
+    "summary_evidence": "The exercise group had lower Insomnia Severity Index scores during follow-up, with reported between-group effect sizes of 0.93 to 1.10, although the difference was not statistically significant at week eight."
+  },
+  {
+    "source_id": "P10_C06",
+    "summary_id": "P10_S03",
+    "score": 0.7,
+    "source_evidence": "large between-group effect size of 0.93-1.10 at weeks two, four, six, and eight",
+    "summary_evidence": "The exercise group had lower Insomnia Severity Index scores during follow-up, with reported between-group effect sizes of 0.93 to 1.10, although the difference was not statistically significant at week eight."
+  },
+  {
+    "source_id": "P10_C07",
+    "summary_id": "P10_S03",
+    "score": 0.4615,
+    "source_evidence": "no significant between-group differences were found in sleep parameters",
+    "summary_evidence": "The exercise group had lower Insomnia Severity Index scores during follow-up, with reported between-group effect sizes of 0.93 to 1.10, although the difference was not statistically significant at week eight."
+  }
+]

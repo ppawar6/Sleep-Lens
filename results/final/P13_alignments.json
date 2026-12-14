@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "P13_C01",
+    "summary_id": "P13_S01",
+    "score": 0.5556,
+    "source_evidence": "One hundred eighteen women and men aged 60 to 92",
+    "summary_evidence": "In a randomized trial, 118 adults aged 60 to 92 took tai chi or low-impact exercise classes three times per week for 24 weeks."
+  },
+  {
+    "source_id": "P13_C02",
+    "summary_id": "P13_S01",
+    "score": 0.8,
+    "source_evidence": "Randomized, controlled trial",
+    "summary_evidence": "In a randomized trial, 118 adults aged 60 to 92 took tai chi or low-impact exercise classes three times per week for 24 weeks."
+  },
+  {
+    "source_id": "P13_C03",
+    "summary_id": "P13_S01",
+    "score": 0.7143,
+    "source_evidence": "Participants were randomized into tai chi or low-impact exercise and participated in a 60-minute session, three times per week, for 24 consecutive weeks",
+    "summary_evidence": "In a randomized trial, 118 adults aged 60 to 92 took tai chi or low-impact exercise classes three times per week for 24 weeks."
+  },
+  {
+    "source_id": "P13_C04",
+    "summary_id": "P13_S01",
+    "score": 1.0,
+    "source_evidence": "tai chi or low-impact exercise",
+    "summary_evidence": "In a randomized trial, 118 adults aged 60 to 92 took tai chi or low-impact exercise classes three times per week for 24 weeks."
+  },
+  {
+    "source_id": "P13_C05",
+    "summary_id": "P13_S02",
+    "score": 0.1667,
+    "source_evidence": "Primary outcome measures were the seven subscales of the Pittsburgh Sleep Quality Index (PSQI), PSQI global score, and Epworth Sleepiness Scale (ESS)",
+    "summary_evidence": "Compared with low-impact exercise, the tai chi group reported better sleep quality and less daytime sleepiness."
+  },
+  {
+    "source_id": "P13_C06",
+    "summary_id": "P13_S03",
+    "score": 0.3571,
+    "source_evidence": "sleep-onset latency of about 18 minutes less per night (95% confidence interval (CI)=-28.64 to -7.12) and sleep duration of about 48 minutes more per night (95% CI=14.71-82.41)",
+    "summary_evidence": "Participants reported falling asleep about 18 minutes sooner (95% CI 7 to 29 minutes sooner) and sleeping about 48 minutes longer per night (95% CI 15 to 82 minutes longer)."
+  },
+  {
+    "source_id": "P13_C07",
+    "summary_id": "P13_S01",
+    "score": 0.2222,
+    "source_evidence": "improve self-rated sleep quality",
+    "summary_evidence": "In a randomized trial, 118 adults aged 60 to 92 took tai chi or low-impact exercise classes three times per week for 24 weeks."
+  }
+]

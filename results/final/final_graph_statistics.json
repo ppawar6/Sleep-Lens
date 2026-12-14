@@ -2,6 +2,9 @@
   {
     "paper_id": "P01",
     "version": "source",
+    "source_status": "available",
+    "summary_status": "available",
+    "ready_for_alignment": true,
     "nodes": 11,
     "edges": 13,
     "density": 0.118182,
@@ -31,17 +34,21 @@
   {
     "paper_id": "P01",
     "version": "summary",
+    "source_status": "available",
+    "summary_status": "available",
+    "ready_for_alignment": true,
     "nodes": 5,
-    "edges": 4,
-    "density": 0.2,
+    "edges": 5,
+    "density": 0.25,
     "semantic_types": {
       "study": 1,
-      "population": 4
+      "intervention": 3,
+      "outcome": 1
     },
     "degree": {
       "P01": 5,
-      "P01_S01": 2,
-      "P01_S02": 2,
+      "P01_S01": 3,
+      "P01_S02": 3,
       "P01_S03": 2,
       "P01_S04": 2
     }
@@ -49,6 +56,9 @@
   {
     "paper_id": "P02",
     "version": "source",
+    "source_status": "available",
+    "summary_status": "available",
+    "ready_for_alignment": true,
     "nodes": 11,
     "edges": 13,
     "density": 0.118182,
@@ -78,27 +88,32 @@
   {
     "paper_id": "P02",
     "version": "summary",
+    "source_status": "available",
+    "summary_status": "available",
+    "ready_for_alignment": true,
     "nodes": 5,
     "edges": 5,
     "density": 0.25,
     "semantic_types": {
       "study": 1,
-      "population": 1,
+      "intervention": 2,
       "outcome": 1,
-      "intervention": 1,
       "qualification": 1
     },
     "degree": {
       "P02": 5,
-      "P02_S01": 2,
+      "P02_S01": 3,
       "P02_S02": 3,
-      "P02_S03": 3,
+      "P02_S03": 2,
       "P02_S04": 2
     }
   },
   {
     "paper_id": "P03",
     "version": "source",
+    "source_status": "available",
+    "summary_status": "available",
+    "ready_for_alignment": true,
     "nodes": 11,
     "edges": 12,
     "density": 0.109091,
@@ -128,14 +143,17 @@
   {
     "paper_id": "P03",
     "version": "summary",
+    "source_status": "available",
+    "summary_status": "available",
+    "ready_for_alignment": true,
     "nodes": 5,
     "edges": 4,
     "density": 0.2,
     "semantic_types": {
       "study": 1,
-      "population": 2,
+      "intervention": 2,
       "comparator": 1,
-      "intervention": 1
+      "population": 1
     },
     "degree": {
       "P03": 5,
@@ -143,6 +161,633 @@
       "P03_S02": 2,
       "P03_S03": 2,
       "P03_S04": 2
+    }
+  },
+  {
+    "paper_id": "P04",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 8,
+    "edges": 9,
+    "density": 0.160714,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "comparator": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P04": 8,
+      "P04_C01": 2,
+      "P04_C02": 2,
+      "P04_C03": 4,
+      "P04_C04": 2,
+      "P04_C05": 3,
+      "P04_C06": 3,
+      "P04_C07": 2
+    }
+  },
+  {
+    "paper_id": "P04",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 5,
+    "edges": 5,
+    "density": 0.25,
+    "semantic_types": {
+      "study": 1,
+      "intervention": 3,
+      "effect_uncertainty": 1
+    },
+    "degree": {
+      "P04": 5,
+      "P04_S01": 3,
+      "P04_S02": 2,
+      "P04_S03": 2,
+      "P04_S04": 3
+    }
+  },
+  {
+    "paper_id": "P05",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 8,
+    "edges": 9,
+    "density": 0.160714,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "comparator": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P05": 8,
+      "P05_C01": 2,
+      "P05_C02": 2,
+      "P05_C03": 4,
+      "P05_C04": 2,
+      "P05_C05": 3,
+      "P05_C06": 3,
+      "P05_C07": 2
+    }
+  },
+  {
+    "paper_id": "P05",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 5,
+    "edges": 5,
+    "density": 0.25,
+    "semantic_types": {
+      "study": 1,
+      "intervention": 2,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P05": 5,
+      "P05_S01": 3,
+      "P05_S02": 2,
+      "P05_S03": 3,
+      "P05_S04": 2
+    }
+  },
+  {
+    "paper_id": "P06",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 8,
+    "edges": 9,
+    "density": 0.160714,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "comparator": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P06": 8,
+      "P06_C01": 2,
+      "P06_C02": 2,
+      "P06_C03": 4,
+      "P06_C04": 2,
+      "P06_C05": 3,
+      "P06_C06": 3,
+      "P06_C07": 2
+    }
+  },
+  {
+    "paper_id": "P06",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 5,
+    "edges": 4,
+    "density": 0.2,
+    "semantic_types": {
+      "study": 1,
+      "intervention": 3,
+      "design": 1
+    },
+    "degree": {
+      "P06": 5,
+      "P06_S01": 2,
+      "P06_S02": 2,
+      "P06_S03": 2,
+      "P06_S04": 2
+    }
+  },
+  {
+    "paper_id": "P07",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 8,
+    "edges": 9,
+    "density": 0.160714,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "comparator": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P07": 8,
+      "P07_C01": 2,
+      "P07_C02": 2,
+      "P07_C03": 4,
+      "P07_C04": 2,
+      "P07_C05": 3,
+      "P07_C06": 3,
+      "P07_C07": 2
+    }
+  },
+  {
+    "paper_id": "P07",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 5,
+    "edges": 6,
+    "density": 0.3,
+    "semantic_types": {
+      "study": 1,
+      "intervention": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P07": 5,
+      "P07_S01": 4,
+      "P07_S02": 3,
+      "P07_S03": 3,
+      "P07_S04": 2
+    }
+  },
+  {
+    "paper_id": "P08",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 9,
+    "edges": 11,
+    "density": 0.152778,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "outcome": 1,
+      "measurement": 1,
+      "effect_uncertainty": 2,
+      "qualification": 1
+    },
+    "degree": {
+      "P08": 9,
+      "P08_C01": 2,
+      "P08_C02": 2,
+      "P08_C03": 5,
+      "P08_C04": 3,
+      "P08_C05": 2,
+      "P08_C06": 3,
+      "P08_C07": 3,
+      "P08_C08": 2
+    }
+  },
+  {
+    "paper_id": "P08",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 5,
+    "edges": 4,
+    "density": 0.2,
+    "semantic_types": {
+      "study": 1,
+      "time_point": 1,
+      "effect_uncertainty": 2,
+      "qualification": 1
+    },
+    "degree": {
+      "P08": 5,
+      "P08_S01": 2,
+      "P08_S02": 2,
+      "P08_S03": 2,
+      "P08_S04": 2
+    }
+  },
+  {
+    "paper_id": "P09",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 7,
+    "edges": 8,
+    "density": 0.190476,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P09": 7,
+      "P09_C01": 2,
+      "P09_C02": 2,
+      "P09_C03": 4,
+      "P09_C04": 3,
+      "P09_C05": 3,
+      "P09_C06": 2
+    }
+  },
+  {
+    "paper_id": "P09",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 5,
+    "edges": 5,
+    "density": 0.25,
+    "semantic_types": {
+      "study": 1,
+      "intervention": 2,
+      "outcome": 1,
+      "comparator": 1
+    },
+    "degree": {
+      "P09": 5,
+      "P09_S01": 3,
+      "P09_S02": 3,
+      "P09_S03": 2,
+      "P09_S04": 2
+    }
+  },
+  {
+    "paper_id": "P10",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 8,
+    "edges": 9,
+    "density": 0.160714,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "comparator": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P10": 8,
+      "P10_C01": 2,
+      "P10_C02": 2,
+      "P10_C03": 4,
+      "P10_C04": 2,
+      "P10_C05": 3,
+      "P10_C06": 3,
+      "P10_C07": 2
+    }
+  },
+  {
+    "paper_id": "P10",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 5,
+    "edges": 5,
+    "density": 0.25,
+    "semantic_types": {
+      "study": 1,
+      "intervention": 3,
+      "effect_uncertainty": 1
+    },
+    "degree": {
+      "P10": 5,
+      "P10_S01": 3,
+      "P10_S02": 2,
+      "P10_S03": 2,
+      "P10_S04": 3
+    }
+  },
+  {
+    "paper_id": "P11",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 8,
+    "edges": 9,
+    "density": 0.160714,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "comparator": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P11": 8,
+      "P11_C01": 2,
+      "P11_C02": 2,
+      "P11_C03": 4,
+      "P11_C04": 2,
+      "P11_C05": 3,
+      "P11_C06": 3,
+      "P11_C07": 2
+    }
+  },
+  {
+    "paper_id": "P11",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 4,
+    "edges": 3,
+    "density": 0.25,
+    "semantic_types": {
+      "study": 1,
+      "intervention": 2,
+      "population": 1
+    },
+    "degree": {
+      "P11": 4,
+      "P11_S01": 2,
+      "P11_S02": 2,
+      "P11_S03": 2
+    }
+  },
+  {
+    "paper_id": "P12",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 8,
+    "edges": 9,
+    "density": 0.160714,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "comparator": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P12": 8,
+      "P12_C01": 2,
+      "P12_C02": 2,
+      "P12_C03": 4,
+      "P12_C04": 2,
+      "P12_C05": 3,
+      "P12_C06": 3,
+      "P12_C07": 2
+    }
+  },
+  {
+    "paper_id": "P12",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 5,
+    "edges": 6,
+    "density": 0.3,
+    "semantic_types": {
+      "study": 1,
+      "intervention": 2,
+      "outcome": 2
+    },
+    "degree": {
+      "P12": 5,
+      "P12_S01": 4,
+      "P12_S02": 3,
+      "P12_S03": 2,
+      "P12_S04": 3
+    }
+  },
+  {
+    "paper_id": "P13",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 8,
+    "edges": 9,
+    "density": 0.160714,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "comparator": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P13": 8,
+      "P13_C01": 2,
+      "P13_C02": 2,
+      "P13_C03": 4,
+      "P13_C04": 2,
+      "P13_C05": 3,
+      "P13_C06": 3,
+      "P13_C07": 2
+    }
+  },
+  {
+    "paper_id": "P13",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 4,
+    "edges": 4,
+    "density": 0.333333,
+    "semantic_types": {
+      "study": 1,
+      "intervention": 2,
+      "effect_uncertainty": 1
+    },
+    "degree": {
+      "P13": 4,
+      "P13_S01": 3,
+      "P13_S02": 2,
+      "P13_S03": 3
+    }
+  },
+  {
+    "paper_id": "P14",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 8,
+    "edges": 9,
+    "density": 0.160714,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "comparator": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P14": 8,
+      "P14_C01": 2,
+      "P14_C02": 2,
+      "P14_C03": 4,
+      "P14_C04": 2,
+      "P14_C05": 3,
+      "P14_C06": 3,
+      "P14_C07": 2
+    }
+  },
+  {
+    "paper_id": "P14",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 5,
+    "edges": 4,
+    "density": 0.2,
+    "semantic_types": {
+      "study": 1,
+      "comparator": 3,
+      "outcome": 1
+    },
+    "degree": {
+      "P14": 5,
+      "P14_S01": 2,
+      "P14_S02": 2,
+      "P14_S03": 2,
+      "P14_S04": 2
+    }
+  },
+  {
+    "paper_id": "P15",
+    "version": "source",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 8,
+    "edges": 9,
+    "density": 0.160714,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "design": 1,
+      "intervention": 1,
+      "comparator": 1,
+      "outcome": 1,
+      "effect_uncertainty": 1,
+      "qualification": 1
+    },
+    "degree": {
+      "P15": 8,
+      "P15_C01": 2,
+      "P15_C02": 2,
+      "P15_C03": 4,
+      "P15_C04": 2,
+      "P15_C05": 3,
+      "P15_C06": 3,
+      "P15_C07": 2
+    }
+  },
+  {
+    "paper_id": "P15",
+    "version": "summary",
+    "source_status": "available_abstract",
+    "summary_status": "available",
+    "ready_for_alignment": true,
+    "nodes": 5,
+    "edges": 4,
+    "density": 0.2,
+    "semantic_types": {
+      "study": 1,
+      "population": 1,
+      "intervention": 2,
+      "design": 1
+    },
+    "degree": {
+      "P15": 5,
+      "P15_S01": 2,
+      "P15_S02": 2,
+      "P15_S03": 2,
+      "P15_S04": 2
     }
   }
 ]

@@ -1,0 +1,51 @@
+[
+  {
+    "source_id": "P05_C01",
+    "summary_id": "P05_S01",
+    "score": 0.8889,
+    "source_evidence": "underactive adults 55 years old or older (n=66) with mild to moderate chronic sleep complaints",
+    "summary_evidence": "Sixty-six underactive adults aged 55 or older with mild to moderate chronic sleep complaints were randomized to 12 months of mainly moderate-intensity endurance exercise or health education."
+  },
+  {
+    "source_id": "P05_C02",
+    "summary_id": "P05_S01",
+    "score": 0.625,
+    "source_evidence": "randomly assigned to a 12-month program",
+    "summary_evidence": "Sixty-six underactive adults aged 55 or older with mild to moderate chronic sleep complaints were randomized to 12 months of mainly moderate-intensity endurance exercise or health education."
+  },
+  {
+    "source_id": "P05_C03",
+    "summary_id": "P05_S01",
+    "score": 0.8,
+    "source_evidence": "primarily moderate-intensity endurance exercise",
+    "summary_evidence": "Sixty-six underactive adults aged 55 or older with mild to moderate chronic sleep complaints were randomized to 12 months of mainly moderate-intensity endurance exercise or health education."
+  },
+  {
+    "source_id": "P05_C04",
+    "summary_id": "P05_S01",
+    "score": 0.6667,
+    "source_evidence": "or a health education control program",
+    "summary_evidence": "Sixty-six underactive adults aged 55 or older with mild to moderate chronic sleep complaints were randomized to 12 months of mainly moderate-intensity endurance exercise or health education."
+  },
+  {
+    "source_id": "P05_C05",
+    "summary_id": "P05_S01",
+    "score": 0.2,
+    "source_evidence": "main outcome measure was polysomnographic sleep recordings, with additional measures of subjective sleep quality",
+    "summary_evidence": "Sixty-six underactive adults aged 55 or older with mild to moderate chronic sleep complaints were randomized to 12 months of mainly moderate-intensity endurance exercise or health education."
+  },
+  {
+    "source_id": "P05_C06",
+    "summary_id": "P05_S02",
+    "score": 0.4,
+    "source_evidence": "between-arm difference=2.3, 95% confidence interval [CI], 0.7-4.0; p=.03",
+    "summary_evidence": "Laboratory sleep recordings showed less stage 1 sleep (between-group difference 2.3, 95% CI 0.7 to 4.0), more stage 2 sleep, and fewer early-night awakenings in the exercise group."
+  },
+  {
+    "source_id": "P05_C07",
+    "summary_id": "P05_S04",
+    "score": 0.2857,
+    "source_evidence": "improved some objective and subjective dimensions of sleep to a modest degree",
+    "summary_evidence": "The authors characterized the improvements as modest."
+  }
+]

@@ -1,7 +1,7 @@
 {
-  "scope": "Three purposively chosen public abstracts. Feasibility demonstration, not a systematic review.",
-  "generation": "Summaries and structured claim extraction authored by Pratiksha and ChatGPT assistant in this session. Deterministic replay uses the saved records, not fresh LLM calls.",
-  "annotation": "  Human + AI-assisted provisional labels. Claims chosen during pilot development, not preregistered.",
+  "scope": "Fifteen eligible adult exercise-or-physical-activity studies with measured sleep outcomes and 114 source-first information units. Purposive educational corpus, not a systematic review.",
+  "generation": "Saved summaries and structured claim extraction were prepared with ChatGPT assistance using SLEEP-LENS-S1 v2. Deterministic replay uses saved records and does not require fresh LLM calls.",
+  "annotation": "Two independent completed reviewer worksheets produced 89/114 agreement (78.1%), unweighted Cohen's kappa 0.571944, and 25 disagreements before adjudication. Final model evaluation uses saved adjudicated decisions.",
   "excluded": "No patient data. No adverse-event omission scoring when the abstract does not report adverse events.",
   "copyright": "Article text remains under each original license. P02 is CC BY-NC and restricts commercial reuse. Code license does not relicense source abstracts.",
   "final_mode": {
@@ -11,7 +11,19 @@
     "annotation_files": "annotations/pratiksha_annotations.csv and annotations/natalie_annotations.csv",
     "agreement_rule": "Raw agreement and unweighted Cohen's kappa are computed from the two original completed worksheets before adjudication.",
     "graph_rule": "Source and summary graphs are extracted independently from their own text; pilot status fields are not read by final_pipeline.py.",
-    "model_status": "Annotation-gated; no final metrics are claimed until two completed worksheets and adjudication are available.",
+    "model_status": "Final comparison saved: preliminary fixed graph averaging plus trainable two-layer GCN versus logistic regression. Results are in results/final/model_results.json and model_metric_summary.json.",
+    "agreement": {
+      "jointly_labeled_units": 114,
+      "raw_agreement": 0.780702,
+      "unweighted_cohen_kappa": 0.571944,
+      "disagreements": 25,
+      "adjudication_ids_verified": true,
+      "joint_approval_recorded": false
+    },
+    "reader_feedback": {
+      "output": "results/final/reader_feedback.json",
+      "summary_fidelity_indicator": "(Preserved + Reasonable compression) / all units = 104/114 = 0.9122807018; descriptive coverage indicator, not clinical trust or model accuracy."
+    },
     "summary_merge": {
       "source_file": "C:/Users/HP LAPTOP/Downloads/Exercise_Sleep_GitHub_Package/exercise-sleep-summary-omissions/data/sleep_lens_summaries.json",
       "paper_ids": [

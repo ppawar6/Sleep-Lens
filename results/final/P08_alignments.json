@@ -1,0 +1,58 @@
+[
+  {
+    "source_id": "P08_C01",
+    "summary_id": "P08_S01",
+    "score": 0.5714,
+    "source_evidence": "A two-armed parallel randomized controlled trial (N=41; 30 females)",
+    "summary_evidence": "Forty-one inactive adults with insomnia were enrolled in a two-arm randomized trial of a monitored program targeting at least 150 minutes of moderate-to-vigorous activity per week for six months."
+  },
+  {
+    "source_id": "P08_C02",
+    "summary_id": "P08_S01",
+    "score": 0.5,
+    "source_evidence": "A two-armed parallel randomized controlled trial",
+    "summary_evidence": "Forty-one inactive adults with insomnia were enrolled in a two-arm randomized trial of a monitored program targeting at least 150 minutes of moderate-to-vigorous activity per week for six months."
+  },
+  {
+    "source_id": "P08_C03",
+    "summary_id": "P08_S01",
+    "score": 0.9333,
+    "source_evidence": "a monitored program of \u2265150 min of moderate- to vigorous-intensity physical activity per week, for 6 months",
+    "summary_evidence": "Forty-one inactive adults with insomnia were enrolled in a two-arm randomized trial of a monitored program targeting at least 150 minutes of moderate-to-vigorous activity per week for six months."
+  },
+  {
+    "source_id": "P08_C04",
+    "summary_id": "P08_S02",
+    "score": 0.75,
+    "source_evidence": "The principal end-point was the Insomnia Severity Index at 6 months post-baseline",
+    "summary_evidence": "At six months, the activity group\u2019s Insomnia Severity Index score fell by an average of four points (p = 0.03)."
+  },
+  {
+    "source_id": "P08_C05",
+    "summary_id": "P08_S03",
+    "score": 0.375,
+    "source_evidence": "Secondary outcomes included measures of mood, fatigue and daytime sleepiness. Activity and light exposure were monitored throughout the trial using accelerometry and actigraphy",
+    "summary_evidence": "Depression and anxiety scores also declined, while daytime fatigue showed no significant effect."
+  },
+  {
+    "source_id": "P08_C06",
+    "summary_id": "P08_S02",
+    "score": 0.5714,
+    "source_evidence": "significantly reduced insomnia symptom severity (F_{8,26} = 5.16, P = 0.03), with an average reduction of four points",
+    "summary_evidence": "At six months, the activity group\u2019s Insomnia Severity Index score fell by an average of four points (p = 0.03)."
+  },
+  {
+    "source_id": "P08_C07",
+    "summary_id": "P08_S03",
+    "score": 0.7273,
+    "source_evidence": "significantly reduced depression and anxiety scores ... Daytime fatigue showed no significant effect of the intervention",
+    "summary_evidence": "Depression and anxiety scores also declined, while daytime fatigue showed no significant effect."
+  },
+  {
+    "source_id": "P08_C08",
+    "summary_id": "P08_S04",
+    "score": 0.5455,
+    "source_evidence": "All of the changes were independent of daily light exposure. Adherence and retention were high",
+    "summary_evidence": "The reported changes were independent of measured light exposure."
+  }
+]

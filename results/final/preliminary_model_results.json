@@ -1,0 +1,155 @@
+{
+  "status": "final annotation evaluation",
+  "seeds": [
+    17,
+    29,
+    41
+  ],
+  "results": [
+    {
+      "seed": 17,
+      "test_papers": [
+        "P08",
+        "P11",
+        "P15"
+      ],
+      "logistic_regression": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "macro_f1": 0.5,
+        "confusion_matrix": [
+          [
+            22,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "per_binary_class_f1": {
+          "0": 1.0,
+          "1": 0.0
+        }
+      },
+      "gcn": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "macro_f1": 0.5,
+        "confusion_matrix": [
+          [
+            22,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "per_binary_class_f1": {
+          "0": 1.0,
+          "1": 0.0
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "test_papers": [
+        "P03",
+        "P08",
+        "P15"
+      ],
+      "logistic_regression": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "macro_f1": 0.4791666666666667,
+        "confusion_matrix": [
+          [
+            23,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "per_binary_class_f1": {
+          "0": 0.9583333333333334,
+          "1": 0.0
+        }
+      },
+      "gcn": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "macro_f1": 0.4791666666666667,
+        "confusion_matrix": [
+          [
+            23,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "per_binary_class_f1": {
+          "0": 0.9583333333333334,
+          "1": 0.0
+        }
+      }
+    },
+    {
+      "seed": 41,
+      "test_papers": [
+        "P02",
+        "P11",
+        "P12"
+      ],
+      "logistic_regression": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "macro_f1": 0.4782608695652174,
+        "confusion_matrix": [
+          [
+            22,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "per_binary_class_f1": {
+          "0": 0.9565217391304348,
+          "1": 0.0
+        }
+      },
+      "gcn": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "macro_f1": 0.4782608695652174,
+        "confusion_matrix": [
+          [
+            22,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "per_binary_class_f1": {
+          "0": 0.9565217391304348,
+          "1": 0.0
+        }
+      }
+    }
+  ],
+  "comparison_type": "fixed_graph_averaging_preliminary"
+}
