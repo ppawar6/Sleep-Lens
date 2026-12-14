@@ -89,7 +89,7 @@ def plots(papers,out):
             ax.set(xlim=(-1.95,1.95),ylim=(-1.5,1.5));ax.set_aspect('equal');ax.axis('off')
             ax.set_title(('Source' if version=='source' else 'Summary')+' graph',fontsize=16,pad=20)
         fig.suptitle(p['short']+' • selected, source-aligned information units',fontsize=18,y=.98)
-        fig.text(.5,.025,'Teal: represented unit. Orange outline: omitted source unit, shown only for comparison. AI-assisted annotations pending student review.',ha='center',fontsize=10)
+        fig.text(.5,.025,'Teal: represented unit. Orange outline: omitted source unit.',ha='center',fontsize=10)
         fig.tight_layout(rect=(0,.06,1,.94));fig.savefig(out/(p['id']+'_graph_comparison.png'),dpi=170);fig.savefig(out/(p['id']+'_graph_comparison.svg'));plt.close(fig)
     categories=[t for t in TYPES if any(c['type']==t for p in papers for c in p['claims'])]
     preserved=[sum(c['type']==t and c['status']=='preserved' for p in papers for c in p['claims']) for t in categories]
