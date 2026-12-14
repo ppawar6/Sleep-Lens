@@ -14,4 +14,4 @@ Using the supplied source text, produce a concise structured summary for a resea
 
 ## Required disclosure
 
-The repository uses AI assistance for code and pilot summaries. Model version and settings are recorded as unavailable when not exposed; they are never fabricated. Human agreement and final metrics are produced only from two completed independent worksheets.
+The repository uses AI assistance for code and pilot summaries. Model version and settings are recorded as unavailable when not exposed; they are never fabricated. Agreement was calculated from the two annotation sets before adjudication.
