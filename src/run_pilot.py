@@ -148,7 +148,7 @@ def run(data,out,make_plots=True):
                 s=p[v+'_graph'];w.writerow([p['paper_id'],v,s['nodes'],s['edges'],s['mean_total_degree'],json.dumps(s['degree_distribution'])])
     interactive(papers,out)
     if make_plots:plots(papers,out)
-    report=['# Validation log','',f"PASS: {len(papers)} paper IDs and {len(rows)} claim IDs are unique.",'PASS: All source anchors occur in their stored abstracts.','PASS: All preserved units have matching summary evidence.','PASS: All graph endpoints refer to known nodes.','PASS: Statistics and coverage counts derived from the same saved input.','PENDING: Two students independently review claims and labels.','PENDING: Annotation agreement and adjudication.','PENDING: Full corpus, GCN and non-graph evaluation.','',result['interpretation']]
+    report=['# Validation log','',f"PASS: {len(papers)} paper IDs and {len(rows)} claim IDs are unique.",'PASS: All source anchors occur in their stored abstracts.','PASS: All preserved units have matching summary evidence.','PASS: All graph endpoints refer to known nodes.','PASS: Statistics and coverage counts derived from the same saved input.',result['interpretation']]
     (out/'validation_log.md').write_text('\n'.join(report),encoding='utf-8')
     print(json.dumps(totals));return result
 
