@@ -1,0 +1,26 @@
+paper_id,unit_id,reviewer_1,reviewer_2
+P01,P01_C01,Preserved,Reasonable compression
+P01,P01_C02,Preserved,Reasonable compression
+P01,P01_C10,Consequential omission,Reasonable compression
+P02,P02_C09,Consequential omission,Reasonable compression
+P04,P04_C03,Consequential omission,Reasonable compression
+P04,P04_C07,Preserved,Reasonable compression
+P06,P06_C06,Consequential omission,Reasonable compression
+P06,P06_C07,Consequential omission,Reasonable compression
+P07,P07_C05,Reasonable compression,Preserved
+P08,P08_C04,Preserved,Reasonable compression
+P08,P08_C05,Consequential omission,Reasonable compression
+P08,P08_C06,Reasonable compression,Preserved
+P08,P08_C08,Consequential omission,Reasonable compression
+P09,P09_C04,Reasonable compression,Preserved
+P09,P09_C05,Reasonable compression,Preserved
+P10,P10_C05,Preserved,Reasonable compression
+P10,P10_C06,Consequential omission,Reasonable compression
+P11,P11_C03,Preserved,Reasonable compression
+P11,P11_C06,Preserved,Reasonable compression
+P11,P11_C07,Consequential omission,Reasonable compression
+P12,P12_C05,Preserved,Reasonable compression
+P13,P13_C01,Reasonable compression,Preserved
+P13,P13_C03,Consequential omission,Reasonable compression
+P14,P14_C05,Consequential omission,Reasonable compression
+P14,P14_C06,Reasonable compression,Preserved

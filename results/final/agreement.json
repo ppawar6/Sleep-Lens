@@ -1,0 +1,23 @@
+{
+  "jointly_labeled_units": 114,
+  "raw_agreement": 0.780702,
+  "unweighted_cohen_kappa": 0.571944,
+  "cross_tabulation": {
+    "Preserved": {
+      "Preserved": 66,
+      "Consequential omission": 0,
+      "Reasonable compression": 8
+    },
+    "Consequential omission": {
+      "Preserved": 0,
+      "Consequential omission": 4,
+      "Reasonable compression": 11
+    },
+    "Reasonable compression": {
+      "Preserved": 6,
+      "Consequential omission": 0,
+      "Reasonable compression": 19
+    }
+  },
+  "disagreements": 25
+}
