@@ -1,0 +1,181 @@
+{
+  "source_disagreements": [
+    {
+      "paper_id": "P01",
+      "unit_id": "P01_C01",
+      "reviewer_1": "Preserved",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P01",
+      "unit_id": "P01_C02",
+      "reviewer_1": "Preserved",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P01",
+      "unit_id": "P01_C10",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P02",
+      "unit_id": "P02_C09",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P04",
+      "unit_id": "P04_C03",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P04",
+      "unit_id": "P04_C07",
+      "reviewer_1": "Preserved",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P06",
+      "unit_id": "P06_C06",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P06",
+      "unit_id": "P06_C07",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P07",
+      "unit_id": "P07_C05",
+      "reviewer_1": "Reasonable compression",
+      "reviewer_2": "Preserved"
+    },
+    {
+      "paper_id": "P08",
+      "unit_id": "P08_C04",
+      "reviewer_1": "Preserved",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P08",
+      "unit_id": "P08_C05",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P08",
+      "unit_id": "P08_C06",
+      "reviewer_1": "Reasonable compression",
+      "reviewer_2": "Preserved"
+    },
+    {
+      "paper_id": "P08",
+      "unit_id": "P08_C08",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P09",
+      "unit_id": "P09_C04",
+      "reviewer_1": "Reasonable compression",
+      "reviewer_2": "Preserved"
+    },
+    {
+      "paper_id": "P09",
+      "unit_id": "P09_C05",
+      "reviewer_1": "Reasonable compression",
+      "reviewer_2": "Preserved"
+    },
+    {
+      "paper_id": "P10",
+      "unit_id": "P10_C05",
+      "reviewer_1": "Preserved",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P10",
+      "unit_id": "P10_C06",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P11",
+      "unit_id": "P11_C03",
+      "reviewer_1": "Preserved",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P11",
+      "unit_id": "P11_C06",
+      "reviewer_1": "Preserved",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P11",
+      "unit_id": "P11_C07",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P12",
+      "unit_id": "P12_C05",
+      "reviewer_1": "Preserved",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P13",
+      "unit_id": "P13_C01",
+      "reviewer_1": "Reasonable compression",
+      "reviewer_2": "Preserved"
+    },
+    {
+      "paper_id": "P13",
+      "unit_id": "P13_C03",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P14",
+      "unit_id": "P14_C05",
+      "reviewer_1": "Consequential omission",
+      "reviewer_2": "Reasonable compression"
+    },
+    {
+      "paper_id": "P14",
+      "unit_id": "P14_C06",
+      "reviewer_1": "Reasonable compression",
+      "reviewer_2": "Preserved"
+    }
+  ],
+  "final_decisions": {
+    "P01_C01": "Preserved",
+    "P01_C02": "Preserved",
+    "P01_C10": "Consequential omission",
+    "P02_C09": "Consequential omission",
+    "P04_C03": "Consequential omission",
+    "P04_C07": "Preserved",
+    "P06_C06": "Reasonable compression",
+    "P06_C07": "Consequential omission",
+    "P07_C05": "Reasonable compression",
+    "P08_C04": "Preserved",
+    "P08_C05": "Reasonable compression",
+    "P08_C06": "Reasonable compression",
+    "P08_C08": "Reasonable compression",
+    "P09_C04": "Reasonable compression",
+    "P09_C05": "Reasonable compression",
+    "P10_C05": "Reasonable compression",
+    "P10_C06": "Consequential omission",
+    "P11_C03": "Preserved",
+    "P11_C06": "Preserved",
+    "P11_C07": "Reasonable compression",
+    "P12_C05": "Reasonable compression",
+    "P13_C01": "Preserved",
+    "P13_C03": "Consequential omission",
+    "P14_C05": "Reasonable compression",
+    "P14_C06": "Reasonable compression"
+  }
+}
