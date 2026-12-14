@@ -2,7 +2,7 @@
 
 Midterm first evidence for EM 626, AI/ML for Systems, Professor Carlo Lipizzi.
 
-**Status:** the midterm pilot remains reproducible as a separate mode. Final-mode preparation now contains **15 source-verified PMID records**, including P08's publisher Summary. New summaries are not fabricated; they remain flagged as unavailable until generated from the saved prompt. No human agreement or final model result is claimed until both worksheets are completed.
+**Status:** the midterm pilot remains reproducible as a separate mode. Final mode contains **15 eligible papers, saved summaries, and 114 source-first information units**. Two completed independent worksheets produce 89/114 agreement (78.1%), unweighted Cohen's kappa 0.572, and 25 disagreements before adjudication. The saved adjudication is used only for final model evaluation.
 
 ## Run on Windows PowerShell, macOS or Linux
 
@@ -36,16 +36,16 @@ Exact Windows PowerShell replay commands (from the repository root):
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-Open `results/interactive_graphs.html` in a browser. Inspect `results/results.json`, `graph_statistics.csv`, `annotation_review.csv`, PNG/SVG plots and GraphML files. All output is regenerated from `data/pilot.json`.
+Open `results/interactive_graphs.html` in a browser. Inspect `results/results.json`, `graph_statistics.csv`, `annotation_review.csv`, PNG/SVG plots and GraphML files. All pilot output is regenerated from `data/pilot.json`.
 
 ## Final workflow (offline)
 
-1. Review `data/selection_protocol.md` and import additional source records into `data/corpus_manifest.csv`; only records with `eligibility=eligible` and `reuse_verified=verified` are counted as verified.
-2. Prepare two blank, independent worksheets (never place completed files under `results/`):
+1. A fresh checkout rebuilds the local final corpus by keeping the restricted source records in `data/local_inputs/`, then running `merge-summaries` against the keyed `data/sleep_lens_summaries.json`. `data/final_corpus.json` is a generated local file and is intentionally not required to contain redistributable full text.
+2. Prepare or refresh two matching worksheets (never place completed files under `results/`):
 
    `python src/final_pipeline.py prepare-annotations`
 
-   Fill [annotations/pratiksha_annotations.csv](annotations/pratiksha_annotations.csv) and [annotations/natalie_annotations.csv](annotations/natalie_annotations.csv) independently. Use the exact labels and complete evidence/rationale fields.
+   Fill [annotations/pratiksha_annotations.csv](annotations/pratiksha_annotations.csv) and [annotations/natalie_annotations.csv](annotations/natalie_annotations.csv) independently. The command merges existing reviewer fields by paper/unit ID, so reruns preserve ratings, evidence, and rationales.
 3. After both are complete, compute agreement and disagreements:
 
    `python src/final_pipeline.py agreement`
@@ -53,7 +53,7 @@ Open `results/interactive_graphs.html` in a browser. Inspect `results/results.js
    This writes `results/final/agreement.json` and `results/final/disagreements.csv`. It refuses blank or mismatched worksheets and never invents judgments.
 4. After adjudicating only the disagreements in a separate CSV with columns `unit_id,final_label`, import them without overwriting the originals:
 
-   `python src/final_pipeline.py import-adjudication --decisions annotations/adjudicated_decisions.csv`
+   `python src/final_pipeline.py import-adjudication --decisions annotations/adjudication_decisions.csv`
 
 5. Reproduce independently extracted graphs:
 
@@ -65,7 +65,11 @@ Open `results/interactive_graphs.html` in a browser. Inspect `results/results.js
 
    Or use the single resumable command `python src/final_pipeline.py finalize`: it always recomputes agreement, then runs final models once `annotations/adjudicated.json` exists.
 
-   This writes `results/final/model_results.json` only when both worksheets and all disagreements are resolved. It uses fixed seeds 17, 29, and 41, the same train-only source-unit text features for logistic regression and a two-step normalized source-graph propagation head for the GCN.
+   This writes `results/final/model_results.json`. It uses fixed seeds 17, 29, and 41, the same train-only source-unit text/type features for logistic regression and a trainable two-layer GCN with learned weights on the independently extracted source graph. Validation selects the threshold; test papers remain held out.
+
+7. Generate reader feedback from the saved adjudication:
+
+   `python src/final_pipeline.py reader-feedback`
 
 To merge saved summaries supplied in the keyed summary file and regenerate worksheets:
 
@@ -74,11 +78,11 @@ To merge saved summaries supplied in the keyed summary file and regenerate works
 & '.venv\Scripts\python.exe' src\final_pipeline.py prepare-annotations
 ```
 
-The final model path is intentionally annotation-gated. No credentials or live model calls are required for the preparation, graph, and agreement steps. Exact prompt text and provenance disclosures are in `prompts/FINAL_PROMPTS.md` and `data/provenance.json`.
+No credentials or live model calls are required to replay the saved corpus, graphs, agreement, feedback, or models. Exact prompt text and provenance disclosures are in `prompts/FINAL_PROMPTS.md` and `data/provenance.json`. Restricted source text belongs in `data/local_inputs/` and is not redistributed when permission is unclear.
 
 ## What the first evidence actually shows
 
-The saved summaries retain 20 of 30 selected information units and omit 10 under the provisional annotation scheme. These descriptive counts are conditional on our chosen units and summaries. They do not estimate general LLM performance. Source graphs cover the ten selected units per paper, not every fact in the abstract. Summary graphs project retained units into the same schema. Smaller summary graphs are expected by construction.
+The final adjudication labels 74 units Preserved, 30 Reasonable compression, and 10 Consequential omission. The descriptive summary-fidelity indicator is `(Preserved + Reasonable compression) / 114 = 0.9123`; it measures coverage judged non-consequential, not clinical trust or model accuracy. Source graphs and summary graphs are extracted independently from their own texts; the summary graph is not built from labels.
 
 ## Pilot graphs
 
@@ -108,7 +112,7 @@ Read each source abstract and summary. Complete reviewer columns in a COPY of `r
 
 ## Final evaluation boundary
 
-The final comparison remains gated on completed independent annotations. Its planned primary target is consequential omission; Preserved and Reasonable compression remain visible as separate categories. Labels, summary node membership, graph differences and exact matching outputs must never enter model inputs. Paper-grouped splits and train-only preprocessing are required. Fixture metrics, if used to verify code, are excluded from report, slides, and final results.
+The primary target is consequential omission; Preserved and Reasonable compression remain visible in annotation and per-category counts. The preliminary fixed-graph run is preserved at `results/final/preliminary_model_results.json`: both models had mean macro-F1 about 0.486 and detected zero consequential omissions. The final trainable comparison is in `results/final/model_results.json` and `model_metric_summary.json`. Labels, summary node membership, graph differences and exact matching outputs never enter model inputs. Paper-grouped splits and train-only preprocessing are required.
 
 ## Source rights and citations
 

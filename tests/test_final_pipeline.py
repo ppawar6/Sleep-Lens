@@ -45,7 +45,9 @@ class FinalPipelineTests(unittest.TestCase):
     def test_grouped_split_has_no_paper_overlap(self):
         spec2 = importlib.util.spec_from_file_location("train_models", P / "src" / "train_models.py")
         tm = importlib.util.module_from_spec(spec2); spec2.loader.exec_module(tm)
-        train, val, test = tm.grouped_split(m.read_json(self.data), 17)
+        papers = m.read_json(self.data)
+        gold = {c["id"]: ("Consequential omission" if c["status"] == "omitted" else "Preserved") for p in papers for c in p["claims"]}
+        train, val, test = tm.grouped_split(papers, gold, 17)
         self.assertEqual(set().union(train, val, test), {"P01", "P02", "P03"})
         self.assertFalse(train & val or train & test or val & test)
 
@@ -55,6 +57,20 @@ class FinalPipelineTests(unittest.TestCase):
         tm = importlib.util.module_from_spec(spec2); spec2.loader.exec_module(tm)
         x, vocab = tm.vectorize(texts, {"train"})
         self.assertIn("sleep", vocab); self.assertNotIn("unseenword", vocab); self.assertEqual(len(x[0]), len(x[1]))
+
+    def test_metrics_regression_is_non_recursive(self):
+        spec2 = importlib.util.spec_from_file_location("train_models", P / "src" / "train_models.py")
+        tm = importlib.util.module_from_spec(spec2); spec2.loader.exec_module(tm)
+        result = tm.metrics([0, 1], [0, 0])
+        self.assertEqual(result["positive_f1"], 0.0)
+        self.assertEqual(result["confusion_matrix"], [[1, 0], [1, 0]])
+
+    def test_trainable_gcn_updates_weights(self):
+        spec2 = importlib.util.spec_from_file_location("train_models", P / "src" / "train_models.py")
+        tm = importlib.util.module_from_spec(spec2); spec2.loader.exec_module(tm)
+        graph = {"node_ids": ["u1", "u2"], "adj": [[1.0, .5], [.5, 1.0]], "features": [[1.0, 0.0], [0.0, 1.0]]}
+        _, updated = tm.train_gcn([graph], {"u1": 1, "u2": 0}, ["u1", "u2"], 2, 17, hidden_dim=4, epochs=4)
+        self.assertTrue(updated)
 
     def test_prepare_preserves_existing_rating_on_rerun(self):
         with tempfile.TemporaryDirectory() as d:

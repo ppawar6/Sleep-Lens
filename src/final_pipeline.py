@@ -240,6 +240,30 @@ def agreement(data_path, first, second, out_dir):
     return result
 
 
+def final_labels(data_path, first, second, adjudicated_path):
+    papers = read_json(data_path); expected = {(p["id"], u["unit_id"]) for p in papers for u in source_units(p)}
+    a, b = read_annotations(first, expected), read_annotations(second, expected)
+    adjudicated = json.loads(pathlib.Path(adjudicated_path).read_text(encoding="utf-8"))
+    disagreements = {uid for uid in a if a[uid]["classification"] != b[uid]["classification"]}
+    decisions = adjudicated.get("final_decisions", {})
+    if set(decisions) != disagreements: raise ValueError("Adjudication IDs must exactly match the 25 original disagreements")
+    labels = {uid: (a[uid]["classification"] if uid not in disagreements else decisions[uid]) for uid in a}
+    return papers, labels
+
+
+def reader_feedback(data_path, first, second, adjudicated_path, out_path):
+    papers, labels = final_labels(data_path, first, second, adjudicated_path); rows = []
+    for paper in papers:
+        for unit in source_units(paper):
+            label = labels[unit["unit_id"]]
+            if label == "Consequential omission":
+                rows.append({"paper_id": paper["id"], "unit_id": unit["unit_id"], "label": label, "source_passage": unit["source_passage"], "summary_passage": paper.get("summary", ""), "reader_feedback": "Add the source detail ‘" + unit["source_passage"] + "’ to the summary because it can change how a reader interprets the study or result."})
+    counts = {label: sum(value == label for value in labels.values()) for label in LABELS}; total = len(labels); indicator = (counts["Preserved"] + counts["Reasonable compression"]) / max(1, total)
+    result = {"summary_fidelity_indicator": {"value": indicator, "numerator": counts["Preserved"] + counts["Reasonable compression"], "denominator": total, "definition": "Share of adjudicated units not labeled Consequential omission; descriptive summary-fidelity indicator, not clinical trust or model accuracy."}, "label_counts": counts, "feedback": rows}
+    pathlib.Path(out_path).write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    return result
+
+
 def import_adjudication(disagreement_path, adjudicated_path, out_path):
     with pathlib.Path(disagreement_path).open(newline="", encoding="utf-8-sig") as f: source = list(csv.DictReader(f))
     with pathlib.Path(adjudicated_path).open(newline="", encoding="utf-8-sig") as f: decisions = list(csv.DictReader(f))
@@ -265,6 +289,7 @@ def main(argv=None):
     p = sub.add_parser("prepare-annotations"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--output", default=ROOT / "annotations")
     p = sub.add_parser("prepare-draft"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--output", default=ROOT / "annotations/pratiksha_annotation_draft.csv")
     p = sub.add_parser("merge-summaries"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--summaries", default=ROOT / "data/sleep_lens_summaries.json"); p.add_argument("--provenance", default=ROOT / "data/provenance.json")
+    p = sub.add_parser("reader-feedback"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); p.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); p.add_argument("--adjudicated", default=ROOT / "annotations/adjudicated.json"); p.add_argument("--output", default=ROOT / "results/final/reader_feedback.json")
     p = sub.add_parser("agreement"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--pratiksha", default=ROOT / "annotations/pratiksha_annotations.csv"); p.add_argument("--natalie", default=ROOT / "annotations/natalie_annotations.csv"); p.add_argument("--output", default=ROOT / "results/final")
     p = sub.add_parser("graphs"); p.add_argument("--data", default=ROOT / "data/final_corpus.json"); p.add_argument("--output", default=ROOT / "results/final")
     p = sub.add_parser("import-adjudication"); p.add_argument("--disagreements", default=ROOT / "results/final/disagreements.csv"); p.add_argument("--decisions", required=True); p.add_argument("--output", default=ROOT / "annotations/adjudicated.json")
@@ -273,6 +298,7 @@ def main(argv=None):
     if args.command == "prepare-annotations": prepare_annotations(args.data, args.output)
     elif args.command == "prepare-draft": print(json.dumps({"draft_rows": prepare_draft(args.data, args.output)}))
     elif args.command == "merge-summaries": print(json.dumps({"merged": merge_summaries(args.data, args.summaries, args.provenance)}))
+    elif args.command == "reader-feedback": print(json.dumps(reader_feedback(args.data, args.pratiksha, args.natalie, args.adjudicated, args.output), indent=2))
     elif args.command == "agreement": print(json.dumps(agreement(args.data, args.pratiksha, args.natalie, args.output), indent=2))
     elif args.command == "graphs": print(json.dumps(run_graphs(args.data, args.output), indent=2))
     elif args.command == "import-adjudication": import_adjudication(args.disagreements, args.decisions, args.output)
