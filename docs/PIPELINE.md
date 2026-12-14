@@ -15,7 +15,6 @@ flowchart TD
  J --> K[Held out evaluation and reader feedback]
 ```
 
-Current checkpoint: the pilot A-G remains implemented as saved assistant-generated outputs and deterministic replay. Final mode adds source-first worksheets, independent agreement, and a text-derived graph path. Independent review and trained evaluation remain gated on two completed worksheets. The final graph model must use source graph plus text features, never label-derived aligned graph differences.
 
 ```mermaid
 flowchart LR
