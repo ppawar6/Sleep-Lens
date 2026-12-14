@@ -78,11 +78,9 @@ To merge saved summaries supplied in the keyed summary file and regenerate works
 & '.venv\Scripts\python.exe' src\final_pipeline.py prepare-annotations
 ```
 
-No credentials or live model calls are required to replay the saved corpus, graphs, agreement, feedback, or models. Exact prompt text and provenance disclosures are in `prompts/FINAL_PROMPTS.md` and `data/provenance.json`. Restricted source text belongs in `data/local_inputs/` and is not redistributed when permission is unclear.
-
 ## What the first evidence actually shows
 
-The final adjudication labels 74 units Preserved, 30 Reasonable compression, and 10 Consequential omission. The descriptive summary-fidelity indicator is `(Preserved + Reasonable compression) / 114 = 0.9123`; it measures coverage judged non-consequential, not clinical trust or model accuracy. Source graphs and summary graphs are extracted independently from their own texts; the summary graph is not built from labels.
+The final adjudication labels 73 units Preserved, 31 Reasonable compression, and 10 Consequential omission. The descriptive summary-fidelity indicator is `(Preserved + Reasonable compression) / 114 = 0.9123`; it measures coverage judged non-consequential, not clinical trust or model accuracy. Source graphs and summary graphs are extracted independently from their own texts; the summary graph is not built from labels.
 
 ## Pilot graphs
 
