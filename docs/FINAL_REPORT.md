@@ -38,7 +38,7 @@ Source and summary graphs are extracted independently from their own text with t
 
 ## Contributions and disclosure
 
-The repository confirms Pratiksha and Natalie as the two independent reviewers through their named worksheet files. The saved team artifacts include the disagreement decisions. Coding and saved-summary preparation used ChatGPT assistance; model version and settings are unavailable where not exposed. No other contribution is inferred from commit history.
+Pratiksha and Natalie reviewed the ratings and jointly resolved all 25 disagreements. The saved team artifacts include the disagreement decisions. Coding and saved-summary preparation used ChatGPT assistance; model version and settings are unavailable where not exposed. No other contribution is inferred from commit history.
 
 ## Threats to validity and contributions
 
